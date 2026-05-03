@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Kanak Jaswal — Brand & Campaign Marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700&family=Caveat:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --ivory:#FEFAF3;
+  --ivory2:#F7F1E8;
+  --terra:#C94B2A;
+  --terra-light:#E8795C;
+  --terra-pale:#FAE8E2;
+  --sage:#4A7055;
+  --sage-light:#7AAB87;
+  --sage-pale:#E8F0EA;
+  --sun:#E8B84B;
+  --sun-pale:#FDF3D8;
+  --rose:#D4748A;
+  --rose-pale:#FAE8ED;
+  --ink:#1C2530;
+  --ink2:#2E3D4A;
+  --mid:#6B7A86;
+  --warm-gray:#C4BAB0;
+  --white:#FFFFFF;
+  --shadow:rgba(28,37,48,0.08);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Lora',serif;background:var(--ivory);color:var(--ink);overflow-x:hidden;cursor:none;}
+
+.cursor{width:12px;height:12px;background:var(--terra);border-radius:50%;position:fixed;z-index:9999;pointer-events:none;transform:translate(-50%,-50%);transition:width .2s,height .2s;}
+.cursor-ring{width:36px;height:36px;border:1.5px solid var(--terra);border-radius:50%;position:fixed;z-index:9998;pointer-events:none;transform:translate(-50%,-50%);transition:all .12s ease;opacity:.5;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:1.2rem 3rem;display:flex;justify-content:space-between;align-items:center;background:rgba(254,250,243,0.95);backdrop-filter:blur(16px);border-bottom:1px solid rgba(201,75,42,0.12);}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--ink);}
+.nav-links{display:flex;gap:2.5rem;list-style:none;}
+.nav-links a{font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);text-decoration:none;transition:color .3s;position:relative;}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:1px;background:var(--terra);transition:width .3s;}
+.nav-links a:hover{color:var(--terra);}
+.nav-links a:hover::after{width:100%;}
+
+/* ══════════════════
+   PAGE 1 — HERO
+══════════════════ */
+#page1{min-height:100vh;display:grid;grid-template-columns:55% 45%;padding-top:4.5rem;background:var(--ivory);}
+
+.hero-left{padding:5rem 3rem 4rem 5rem;display:flex;flex-direction:column;justify-content:center;position:relative;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.8rem;font-family:'DM Mono',monospace;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-bottom:1.5rem;animation:slideRight .8s ease both;}
+.eyebrow-line{width:28px;height:1px;background:var(--terra);}
+.hero-name{font-family:'Playfair Display',serif;font-size:clamp(3.5rem,6.5vw,6rem);font-weight:900;line-height:.95;color:var(--ink);animation:slideRight .8s .1s ease both;}
+.hero-name .italic{font-style:italic;color:var(--terra);display:block;}
+.hero-hand{font-family:'Caveat',cursive;font-size:1.4rem;color:var(--sage);margin:1.5rem 0;display:flex;align-items:center;gap:.6rem;animation:slideRight .8s .2s ease both;}
+.hero-bio{font-size:.95rem;line-height:1.9;color:var(--mid);max-width:420px;margin-bottom:2rem;animation:slideRight .8s .3s ease both;}
+.hero-pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.5rem;animation:slideRight .8s .4s ease both;}
+.hero-pill{font-family:'DM Mono',monospace;font-size:.63rem;letter-spacing:.06em;padding:.4rem 1rem;border-radius:100px;border:1.5px solid;transition:all .3s;cursor:none;}
+.pt{color:var(--terra);border-color:var(--terra);background:var(--terra-pale);}
+.ps{color:var(--sage);border-color:var(--sage);background:var(--sage-pale);}
+.pu{color:#8A6A10;border-color:var(--sun);background:var(--sun-pale);}
+.hero-pill:hover{transform:translateY(-2px);box-shadow:0 4px 12px var(--shadow);}
+.hero-actions{display:flex;gap:1rem;animation:slideRight .8s .5s ease both;}
+.btn-p{background:var(--terra);color:white;padding:.85rem 2rem;font-family:'DM Mono',monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:.6rem;border-radius:4px;transition:all .3s;cursor:none;}
+.btn-p:hover{background:var(--ink);transform:translateY(-2px);}
+.btn-s{border:1.5px solid var(--ink);color:var(--ink);padding:.85rem 2rem;font-family:'DM Mono',monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:.6rem;border-radius:4px;transition:all .3s;cursor:none;}
+.btn-s:hover{background:var(--ink);color:white;transform:translateY(-2px);}
+
+/* Hero right — warm abstract collage */
+.hero-right{background:var(--ivory2);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.hero-deco-letter{position:absolute;top:-3rem;right:-2rem;font-family:'Playfair Display',serif;font-size:30rem;font-weight:900;font-style:italic;color:rgba(201,75,42,0.05);line-height:1;pointer-events:none;user-select:none;}
+
+/* Floating stat cards */
+.stat-card{position:absolute;background:white;border-radius:14px;padding:1.2rem 1.5rem;box-shadow:0 8px 32px var(--shadow);}
+.sc1{top:16%;left:8%;animation:floatY 6s ease-in-out infinite;}
+.sc2{top:44%;right:6%;animation:floatY 7s 1s ease-in-out infinite;}
+.sc3{bottom:18%;left:12%;animation:floatY 5s 2s ease-in-out infinite;}
+.sc-icon{font-size:1.4rem;margin-bottom:.4rem;}
+.sc-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--terra);line-height:1;}
+.sc-lbl{font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);margin-top:.3rem;}
+
+/* Centre collage */
+.collage{position:relative;width:240px;z-index:1;display:flex;flex-direction:column;}
+.col-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.cg-cell{border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;}
+.cg1{height:120px;background:linear-gradient(135deg,#FAD7C8,#F5A882);}
+.cg2{height:80px;background:linear-gradient(135deg,#C8E6D0,#8FC9A0);margin-top:40px;}
+.cg3{height:80px;background:linear-gradient(135deg,#FDF0C8,#F5D980);margin-top:-40px;}
+.cg4{height:120px;background:linear-gradient(135deg,#D8E8FA,#92B8E0);}
+.col-label{font-family:'Caveat',cursive;font-size:1rem;color:var(--sage);background:white;padding:.3rem .8rem;border-radius:4px;box-shadow:0 2px 8px var(--shadow);transform:rotate(-3deg);text-align:center;margin-top:.8rem;display:inline-block;align-self:flex-start;}
+
+/* ══════════════════
+   PAGE 2 — ABOUT
+══════════════════ */
+#page2{background:var(--white);padding:7rem 5rem;position:relative;overflow:hidden;}
+#page2::before{content:'';position:absolute;top:-100px;right:-100px;width:350px;height:350px;background:var(--terra-pale);border-radius:50%;z-index:0;opacity:.5;}
+#page2::after{content:'';position:absolute;bottom:-80px;left:-80px;width:250px;height:250px;background:var(--sage-pale);border-radius:50%;z-index:0;opacity:.5;}
+
+.p2-inner{position:relative;z-index:1;}
+.p2-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:6rem;align-items:start;}
+
+.sec-lbl{font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);margin-bottom:1.2rem;display:flex;align-items:center;gap:.8rem;}
+.sec-lbl::before{content:'';width:24px;height:1px;background:var(--terra);flex-shrink:0;}
+
+.about-h{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;line-height:1.2;color:var(--ink);margin-bottom:2rem;}
+.about-h .hi{font-style:italic;color:var(--terra);}
+.about-h .un{text-decoration:underline;text-decoration-color:var(--sun);text-decoration-thickness:3px;text-underline-offset:4px;}
+.about-txt{font-size:.93rem;line-height:1.95;color:var(--mid);margin-bottom:1.2rem;}
+.pull-q{background:var(--ivory2);border-left:4px solid var(--terra);padding:1.2rem 1.5rem;margin:2rem 0;border-radius:0 8px 8px 0;position:relative;overflow:hidden;}
+.pull-q::before{content:'\201C';position:absolute;top:-.8rem;left:.5rem;font-family:'Playfair Display',serif;font-size:5rem;color:var(--terra);opacity:.1;line-height:1;}
+.pull-q p{font-family:'Playfair Display',serif;font-size:1.05rem;font-style:italic;color:var(--ink2);line-height:1.7;}
+
+.edu-stack{display:flex;flex-direction:column;gap:.8rem;margin-top:2rem;}
+.edu-card{display:flex;gap:1rem;align-items:flex-start;background:var(--ivory);border-radius:10px;padding:1.2rem;border:1px solid rgba(0,0,0,.06);transition:all .3s;cursor:none;}
+.edu-card:hover{transform:translateX(4px);border-color:var(--terra);}
+.edu-ico{width:40px;height:40px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;}
+.ei1{background:var(--terra-pale);}
+.ei2{background:var(--sage-pale);}
+.edu-deg{font-family:'Playfair Display',serif;font-size:.95rem;font-weight:600;color:var(--ink);margin-bottom:.2rem;}
+.edu-sch{font-size:.78rem;color:var(--mid);}
+.edu-dt{font-family:'DM Mono',monospace;font-size:.63rem;color:var(--terra);margin-top:.2rem;}
+
+/* Skills */
+.skills-h{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--ink);margin-bottom:2rem;}
+.skills-h span{font-style:italic;color:var(--sage);}
+.sk-block{margin-bottom:2.5rem;}
+.sk-lbl{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:1rem;display:flex;align-items:center;gap:.6rem;}
+.sk-lbl::after{flex:1;height:1px;background:var(--sage-pale);content:'';}
+.sk-row{display:flex;justify-content:space-between;align-items:center;padding:.7rem 0;border-bottom:1px solid rgba(0,0,0,.05);}
+.sk-name{font-size:.84rem;color:var(--ink);}
+.sk-dots{display:flex;gap:4px;}
+.sd{width:8px;height:8px;border-radius:50%;background:var(--warm-gray);}
+.sd.f{background:var(--terra);}
+.sd.h{background:linear-gradient(to right,var(--terra) 50%,var(--warm-gray) 50%);}
+.tool-cloud{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem;}
+.tc{font-family:'DM Mono',monospace;font-size:.63rem;letter-spacing:.04em;padding:.35rem .8rem;border-radius:100px;transition:all .2s;cursor:none;}
+.tc-t{background:var(--terra-pale);color:var(--terra);}
+.tc-s{background:var(--sage-pale);color:var(--sage);}
+.tc-u{background:var(--sun-pale);color:#8A6A10;}
+.tc-r{background:var(--rose-pale);color:var(--rose);}
+.tc:hover{transform:scale(1.05);}
+
+/* ══════════════════
+   PAGE 3 — CAMPAIGNS
+══════════════════ */
+#page3{background:var(--ivory);padding:7rem 5rem;}
+.p3-hdr{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:4.5rem;}
+.p3-big{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,5vw,3.8rem);font-weight:700;line-height:1.1;color:var(--ink);}
+.p3-big .it{font-style:italic;color:var(--terra);}
+.p3-sub{font-size:.88rem;color:var(--mid);line-height:1.7;max-width:280px;text-align:right;}
+
+/* Campaign layout */
+.campaigns{display:flex;flex-direction:column;gap:6rem;}
+.camp{display:grid;gap:5rem;align-items:center;}
+.camp:nth-child(odd){grid-template-columns:1fr 1fr;}
+.camp:nth-child(even){grid-template-columns:1fr 1fr;}
+.camp:nth-child(even) .camp-vis{order:-1;}
+
+.camp-info{}
+.camp-no{font-family:'DM Mono',monospace;font-size:.62rem;letter-spacing:.15em;color:var(--warm-gray);margin-bottom:.6rem;}
+.camp-tag{display:inline-block;font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .9rem;border-radius:100px;margin-bottom:1.2rem;}
+.ct-terra{background:var(--terra-pale);color:var(--terra);}
+.ct-sage{background:var(--sage-pale);color:var(--sage);}
+.ct-sun{background:var(--sun-pale);color:#8A6A10;}
+.ct-rose{background:var(--rose-pale);color:var(--rose);}
+.camp-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,2.5vw,2.2rem);font-weight:700;line-height:1.2;color:var(--ink);margin-bottom:1rem;}
+.camp-title em{font-style:italic;color:var(--terra);}
+.camp-desc{font-size:.9rem;line-height:1.95;color:var(--mid);margin-bottom:1.5rem;}
+.camp-metrics{display:flex;gap:1.5rem;padding:1.2rem;border-radius:10px;margin-bottom:1.5rem;}
+.cm-n{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;line-height:1;}
+.cm-l{font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-top:.2rem;}
+.camp-tools{display:flex;flex-wrap:wrap;gap:.4rem;}
+.ctool{font-family:'DM Mono',monospace;font-size:.62rem;border:1px solid rgba(0,0,0,.12);padding:.3rem .7rem;border-radius:4px;color:var(--ink2);transition:all .2s;}
+.ctool:hover{background:var(--ink);color:white;border-color:var(--ink);}
+
+/* Campaign visual area */
+.camp-vis{position:relative;}
+
+/* ── Mockup 1: Phone with Instagram grid ── */
+.phone-wrap{position:relative;width:fit-content;margin:0 auto;}
+.phone{width:230px;background:white;border-radius:36px;box-shadow:0 24px 64px rgba(0,0,0,.18),0 0 0 10px #111,0 0 0 11px #333;overflow:hidden;border:10px solid #111;}
+.ph-notch{width:80px;height:24px;background:#111;border-radius:0 0 16px 16px;margin:0 auto;}
+.ph-screen{padding:.6rem .5rem;}
+.ph-top{display:flex;align-items:center;gap:.5rem;padding:.3rem 0;border-bottom:1px solid #f0f0f0;margin-bottom:.4rem;}
+.ph-av{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--terra),var(--sun));flex-shrink:0;}
+.ph-nm{font-size:.55rem;font-weight:700;color:#111;font-family:sans-serif;}
+.ph-fw{margin-left:auto;font-size:.5rem;color:white;background:var(--terra);padding:.15rem .5rem;border-radius:3px;font-family:sans-serif;font-weight:600;}
+.ig-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2px;}
+.ig-c{aspect-ratio:1;border-radius:3px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;}
+.igc1{background:linear-gradient(135deg,#FF6B35,#F7931E);}
+.igc2{background:linear-gradient(135deg,#2D6A4F,#52B788);}
+.igc3{background:linear-gradient(135deg,#E63946,#FF8FA3);}
+.igc4{background:linear-gradient(135deg,#1D3557,#457B9D);}
+.igc5{background:linear-gradient(135deg,#F4A261,#E76F51);}
+.igc6{background:linear-gradient(135deg,#2EC4B6,#CBF3F0);}
+.ig-txt{font-size:.32rem;color:white;text-align:center;padding:.2rem;line-height:1.3;font-family:sans-serif;font-weight:600;}
+.ph-stats{display:flex;gap:.6rem;padding:.4rem 0;font-size:.48rem;color:#666;font-family:sans-serif;}
+.reach-badge{position:absolute;top:-12px;right:-12px;background:var(--terra);color:white;border-radius:50%;width:68px;height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(201,75,42,.45);z-index:4;}
+.rb-n{font-family:'Playfair Display',serif;font-size:.95rem;font-weight:700;line-height:1;}
+.rb-l{font-size:.3rem;letter-spacing:.1em;text-transform:uppercase;text-align:center;}
+.sticker{position:absolute;border-radius:6px;padding:.45rem .8rem;font-family:'Caveat',cursive;font-size:.9rem;box-shadow:2px 3px 8px rgba(0,0,0,.1);z-index:3;}
+.handnote{position:absolute;font-family:'Caveat',cursive;font-size:.9rem;color:var(--sage);background:rgba(232,240,234,.95);padding:.4rem .8rem;border-radius:4px;box-shadow:1px 2px 6px rgba(0,0,0,.08);white-space:nowrap;z-index:3;}
+
+/* ── Mockup 2: Presentation deck ── */
+.deck{background:white;border-radius:10px;box-shadow:0 24px 64px rgba(0,0,0,.12);overflow:hidden;width:100%;aspect-ratio:16/10;position:relative;}
+.deck-bar{background:var(--ink);padding:.9rem 1.2rem;display:flex;align-items:center;gap:.8rem;}
+.deck-dots{display:flex;gap:5px;}
+.dd{width:9px;height:9px;border-radius:50%;}
+.dd1{background:#FF5F57;}.dd2{background:#FEBC2E;}.dd3{background:#28C840;}
+.deck-ttl{font-family:'DM Mono',monospace;font-size:.55rem;color:rgba(255,255,255,.4);margin-left:auto;letter-spacing:.08em;}
+.deck-body{padding:1.2rem 1.4rem;display:flex;gap:1.2rem;}
+.deck-l{flex:1;}
+.deck-tag{font-size:.45rem;letter-spacing:.15em;text-transform:uppercase;color:var(--terra);font-family:'DM Mono',monospace;margin-bottom:.4rem;}
+.deck-h{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:.7rem;}
+.deck-bars{display:flex;flex-direction:column;gap:.4rem;}
+.db{display:flex;align-items:center;gap:.5rem;}
+.db-lbl{font-size:.42rem;color:var(--mid);width:46px;font-family:sans-serif;flex-shrink:0;}
+.db-trk{flex:1;height:4px;background:#F0EBE3;border-radius:2px;}
+.db-fill{height:100%;border-radius:2px;}
+.deck-r{width:90px;flex-shrink:0;}
+.deck-pie{width:72px;height:72px;border-radius:50%;background:conic-gradient(var(--terra) 0% 40%,var(--sage) 40% 66%,var(--sun) 66% 84%,var(--rose) 84% 100%);margin-bottom:.5rem;}
+.deck-leg{display:flex;flex-direction:column;gap:3px;}
+.dl{display:flex;align-items:center;gap:3px;font-size:.4rem;color:var(--mid);font-family:sans-serif;}
+.dl-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;}
+.deck-foot{background:var(--ivory);padding:.5rem 1.4rem;display:flex;justify-content:space-between;align-items:center;}
+.df-brand{font-family:'Playfair Display',serif;font-size:.52rem;color:var(--mid);}
+.df-pg{font-family:'DM Mono',monospace;font-size:.42rem;color:var(--warm-gray);}
+
+/* ── Mockup 3: Dark research poster ── */
+.poster{background:linear-gradient(150deg,#1C2530,#2E3D4A);border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.22);padding:1.5rem;overflow:hidden;position:relative;width:100%;}
+.pos-badge{display:inline-block;font-family:'DM Mono',monospace;font-size:.42rem;letter-spacing:.15em;text-transform:uppercase;background:var(--terra);color:white;padding:.2rem .6rem;border-radius:2px;margin-bottom:.5rem;}
+.pos-title{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:white;line-height:1.3;}
+.pos-sub{font-size:.52rem;color:rgba(255,255,255,.35);margin-top:.2rem;font-family:sans-serif;}
+.pos-stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem;margin:1rem 0;}
+.ps-s{background:rgba(255,255,255,.06);border-radius:6px;padding:.6rem;text-align:center;}
+.ps-n{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--sun);line-height:1;}
+.ps-l{font-size:.4rem;color:rgba(255,255,255,.35);text-transform:uppercase;letter-spacing:.1em;margin-top:.2rem;font-family:sans-serif;}
+.pos-chart-lbl{font-family:'DM Mono',monospace;font-size:.42rem;color:rgba(255,255,255,.35);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.4rem;}
+.pos-bars{display:flex;align-items:flex-end;gap:4px;height:48px;}
+.pb{flex:1;border-radius:2px 2px 0 0;}
+.pb1{background:rgba(201,75,42,.75);}
+.pb2{background:rgba(74,112,85,.7);}
+.pb3{background:rgba(232,184,75,.7);}
+.pb4{background:rgba(212,116,138,.7);}
+.pb5{background:rgba(201,75,42,.5);}
+.pb6{background:rgba(74,112,85,.5);}
+.pos-x{display:flex;gap:4px;margin-top:3px;}
+.px{flex:1;font-size:.36rem;color:rgba(255,255,255,.25);text-align:center;font-family:sans-serif;}
+
+/* ── Mockup 4: Lifestyle moodboard ── */
+.mboard{background:white;border-radius:12px;box-shadow:0 20px 56px rgba(0,0,0,.1);padding:1.2rem;}
+.mb-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;}
+.mb-title{font-family:'Playfair Display',serif;font-size:.85rem;font-weight:700;color:var(--ink);}
+.mb-tag2{font-family:'DM Mono',monospace;font-size:.42rem;letter-spacing:.08em;text-transform:uppercase;background:var(--rose-pale);color:var(--rose);padding:.2rem .6rem;border-radius:100px;}
+.mb-grid{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:80px 55px 80px;gap:5px;}
+.mb-c{border-radius:7px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:1.3rem;}
+.mbc1{background:linear-gradient(135deg,#FAD7CC,#F5A882);grid-row:span 2;}
+.mbc2{background:linear-gradient(135deg,#E8D5B8,#D4A96A);}
+.mbc3{background:linear-gradient(135deg,#D4E8D4,#8FC9A0);grid-column:span 2;}
+.mbc4{background:linear-gradient(135deg,#F5D4E8,#D4748A);}
+.mbc5{background:linear-gradient(135deg,#D4E4F5,#7AAEDC);grid-row:span 2;}
+.mbc6{background:linear-gradient(135deg,#FAF0D4,#E8C966);}
+.mb-cap{margin-top:.8rem;font-family:'Caveat',cursive;font-size:.88rem;color:var(--mid);text-align:center;}
+
+.camp-divider{width:100%;height:1px;background:linear-gradient(to right,transparent,var(--warm-gray),transparent);margin:1rem 0;}
+
+/* ══════════════════
+   PAGE 4 — EXP + CONTACT
+══════════════════ */
+#page4{background:var(--white);padding:7rem 5rem;position:relative;overflow:hidden;}
+#page4::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;background:var(--terra-pale);border-radius:50%;opacity:.4;z-index:0;}
+#page4::after{content:'';position:absolute;bottom:-80px;left:-80px;width:250px;height:250px;background:var(--sage-pale);border-radius:50%;opacity:.4;z-index:0;}
+.p4-inner{position:relative;z-index:1;}
+.p4-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start;}
+
+.p4-big{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:3rem;}
+.p4-big em{font-style:italic;color:var(--terra);}
+
+.timeline{position:relative;}
+.timeline::before{content:'';position:absolute;left:14px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--terra),rgba(201,75,42,.1));}
+.tl-i{padding-left:3rem;padding-bottom:3rem;position:relative;}
+.tl-dot{position:absolute;left:0;top:4px;width:28px;height:28px;border-radius:50%;background:var(--white);border:2px solid var(--terra);display:flex;align-items:center;justify-content:center;font-size:.7rem;}
+.tl-date{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin-bottom:.4rem;}
+.tl-role{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:600;color:var(--ink);margin-bottom:.2rem;}
+.tl-co{font-size:.78rem;color:var(--sage);margin-bottom:.8rem;font-weight:500;}
+.tl-pts{list-style:none;}
+.tl-pts li{font-size:.82rem;line-height:1.7;color:var(--mid);padding-left:1.2rem;position:relative;margin-bottom:.3rem;}
+.tl-pts li::before{content:'▸';position:absolute;left:0;color:var(--terra);font-size:.7rem;}
+
+.certs-h{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--ink);margin-bottom:1.5rem;}
+.cert-row{display:flex;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid rgba(0,0,0,.06);transition:all .2s;}
+.cert-row:hover{padding-left:.5rem;}
+.cert-ico{width:34px;height:34px;border-radius:8px;background:var(--terra-pale);display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0;}
+.cert-nm{font-size:.83rem;color:var(--ink);font-weight:500;}
+.cert-iss{font-size:.7rem;color:var(--mid);margin-top:.1rem;}
+.cert-yr{margin-left:auto;font-family:'DM Mono',monospace;font-size:.78rem;color:var(--terra);flex-shrink:0;}
+
+/* Contact card — warm light */
+.cc{background:var(--ivory2);border:1px solid rgba(201,75,42,.12);border-radius:16px;padding:2rem;margin-top:2.5rem;position:relative;overflow:hidden;}
+.cc::before{content:'';position:absolute;top:-40px;right:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(201,75,42,.12),transparent 70%);}
+.cc-h{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:.5rem;}
+.cc-h em{font-style:italic;color:var(--terra);}
+.cc-sub{font-size:.82rem;color:var(--mid);margin-bottom:1.5rem;line-height:1.6;}
+.cc-items{display:flex;flex-direction:column;gap:.8rem;margin-bottom:1.5rem;}
+.cc-item{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--mid);}
+.cc-item strong{color:var(--ink);}
+.cc-bul{width:6px;height:6px;border-radius:50%;background:var(--terra);flex-shrink:0;}
+.avail-pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--sage-pale);border:1px solid rgba(74,112,85,.3);color:var(--sage);font-family:'DM Mono',monospace;font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;padding:.5rem 1rem;border-radius:100px;}
+.avail-dot{width:7px;height:7px;border-radius:50%;background:#4ADE80;animation:pulse 2s ease-in-out infinite;}
+
+.signoff{margin-top:2rem;font-family:'Caveat',cursive;font-size:1.3rem;color:var(--warm-gray);transform:rotate(-1deg);text-align:center;}
+
+/* FOOTER */
+footer{background:var(--ivory2);border-top:1px solid rgba(0,0,0,.07);padding:1.5rem 5rem;display:flex;justify-content:space-between;align-items:center;}
+.foot-nm{font-family:'Playfair Display',serif;font-size:.9rem;color:var(--mid);}
+.foot-copy{font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.08em;color:var(--warm-gray);}
+
+/* ANIMATIONS */
+@keyframes slideRight{from{opacity:0;transform:translateX(-24px);}to{opacity:1;transform:translateX(0);}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+@keyframes floatY{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+@keyframes pulse{0%,100%{opacity:1;}50%{opacity:.4;}}
+
+/* ── Social Post Mockups ── */
+.posts-showcase{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start;}
+.sp-post{display:flex;flex-direction:column;gap:.5rem;}
+.sp-post--main{grid-column:1/-1;}
+.sp-post--story .sp-inner{min-height:320px;}
+.sp-inner{border-radius:14px;padding:1rem;box-shadow:0 8px 32px rgba(0,0,0,.13);overflow:hidden;}
+.sp-label{font-family:'DM Mono',monospace;font-size:.42rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-light);text-align:center;padding:.3rem 0;}
+
+@media(max-width:600px){
+  .posts-showcase{grid-template-columns:1fr;}
+  .sp-post--main{grid-column:1;}
+}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.rd1{transition-delay:.1s;}.rd2{transition-delay:.2s;}.rd3{transition-delay:.3s;}.rd4{transition-delay:.4s;}
+
+/* ══════════════════
+   MOBILE RESPONSIVE
+══════════════════ */
+@media (max-width: 768px) {
+
+  /* Hide custom cursor on touch devices */
+  .cursor, .cursor-ring { display: none; }
+  body { cursor: auto; }
+  a, button, .hero-pill, .tc, .ctool, .edu-card { cursor: pointer; }
+
+  /* Nav */
+  nav { padding: 1rem 1.4rem; }
+  .nav-links { gap: 1.2rem; }
+  .nav-links a { font-size: .6rem; letter-spacing: .08em; }
+
+  /* PAGE 1 — HERO */
+  #page1 {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    min-height: auto;
+    padding-top: 5rem;
+  }
+  .hero-left {
+    padding: 2.5rem 1.4rem 2rem;
+    order: 1;
+  }
+  .hero-name { font-size: clamp(3rem, 13vw, 4.5rem); }
+  .hero-bio { font-size: .88rem; max-width: 100%; }
+  .hero-hand { font-size: 1.1rem; }
+  .hero-actions { flex-direction: column; gap: .8rem; }
+  .btn-p, .btn-s { justify-content: center; padding: .9rem 1.5rem; }
+
+  /* Hero right — simplified on mobile */
+  .hero-right {
+    order: 2;
+    min-height: 280px;
+    padding: 2rem 1.4rem;
+  }
+  .hero-deco-letter { font-size: 14rem; top: -1rem; right: -1rem; }
+  .collage { width: 160px; }
+  .cg1, .cg4 { height: 80px; }
+  .cg2, .cg3 { height: 55px; }
+
+  /* Reposition floating stat cards for mobile */
+  .stat-card { padding: .8rem 1rem; border-radius: 10px; }
+  .sc-num { font-size: 1.5rem; }
+  .sc-lbl { font-size: .5rem; }
+  .sc1 { top: 8%; left: 4%; }
+  .sc2 { top: auto; bottom: 8%; right: 4%; }
+  .sc3 { display: none; }
+
+  /* PAGE 2 — ABOUT */
+  #page2 { padding: 4rem 1.4rem; }
+  .p2-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about-h { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+
+  /* PAGE 3 — CAMPAIGNS */
+  #page3 { padding: 4rem 1.4rem; }
+  .p3-hdr { flex-direction: column; align-items: flex-start; gap: 1rem; margin-bottom: 3rem; }
+  .p3-sub { text-align: left; max-width: 100%; }
+  .p3-big { font-size: clamp(2rem, 8vw, 2.8rem); }
+
+  .campaigns { gap: 4rem; }
+  .camp { grid-template-columns: 1fr !important; gap: 2.5rem; }
+  .camp:nth-child(even) .camp-vis { order: 0; }
+
+  /* Scale down phone mockup */
+  .phone { width: 180px; }
+  .reach-badge { width: 54px; height: 54px; }
+  .rb-n { font-size: .8rem; }
+
+  /* Scale down deck */
+  .deck { aspect-ratio: 16/11; }
+  .deck-body { padding: .8rem 1rem; gap: .8rem; }
+  .deck-h { font-size: .75rem; }
+  .deck-r { width: 68px; }
+  .deck-pie { width: 56px; height: 56px; }
+
+  .camp-metrics { gap: .8rem; flex-wrap: wrap; }
+  .cm-n { font-size: 1.4rem; }
+
+  .sticker { font-size: .75rem; padding: .3rem .6rem; }
+  .handnote { font-size: .75rem; white-space: normal; }
+
+  /* PAGE 4 — EXP + CONTACT */
+  #page4 { padding: 4rem 1.4rem; }
+  .p4-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .p4-big { font-size: clamp(1.6rem, 6vw, 2.2rem); margin-bottom: 2rem; }
+
+  .cc { padding: 1.4rem; }
+  .cc-h { font-size: 1.2rem; }
+
+  /* Footer */
+  footer {
+    padding: 1.2rem 1.4rem;
+    flex-direction: column;
+    gap: .5rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-name { font-size: clamp(2.5rem, 11vw, 3.5rem); }
+  .nav-links { gap: .8rem; }
+  .nav-links a { font-size: .55rem; }
+  .hero-pills { gap: .4rem; }
+  .hero-pill { font-size: .58rem; padding: .35rem .8rem; }
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="ring"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Kanak Jaswal</div>
+  <ul class="nav-links">
+    <li><a href="#page1">Home</a></li>
+    <li><a href="#page2">About</a></li>
+    <li><a href="#page3">Campaigns</a></li>
+    <li><a href="#page4">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ═══ PAGE 1 — HERO ═══ -->
+<section id="page1">
+  <div class="hero-left">
+    <div class="hero-eyebrow"><div class="eyebrow-line"></div>Brand & Campaign Marketing · Wales, UK</div>
+    <h1 class="hero-name">Kanak<br/><span class="italic">Jaswal.</span></h1>
+    <div class="hero-hand">↓ MBA · Available Now · Right to Work UK</div>
+    <p class="hero-bio">I craft campaigns that make people stop scrolling. Blending brand storytelling, visual design, and data-driven strategy — especially for fashion, beauty & lifestyle brands.</p>
+    <div class="hero-pills">
+      <span class="hero-pill pt">Brand Strategy</span>
+      <span class="hero-pill ps">Campaign Execution</span>
+      <span class="hero-pill pu">Content Creation</span>
+      <span class="hero-pill pt">Social Media</span>
+      <span class="hero-pill ps">Google Ads ✓</span>
+    </div>
+    <div class="hero-actions">
+      <a href="#page3" class="btn-p">View My Work →</a>
+      <a href="#page4" class="btn-s">Get in Touch</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-deco-letter">K</div>
+    <div class="collage">
+      <div class="col-grid">
+        <div class="cg-cell cg1">🎯</div>
+        <div class="cg-cell cg2">✦</div>
+        <div class="cg-cell cg3">📊</div>
+        <div class="cg-cell cg4">🎨</div>
+      </div>
+      <div class="col-label">creative + strategic 🌿</div>
+    </div>
+    <div class="stat-card sc1"><div class="sc-icon">📈</div><div class="sc-num">30%+</div><div class="sc-lbl">Campaign Reach</div></div>
+    <div class="stat-card sc2"><div class="sc-icon">⭐</div><div class="sc-num">95%</div><div class="sc-lbl">Client Satisfaction</div></div>
+    <div class="stat-card sc3"><div class="sc-icon">🏆</div><div class="sc-num">Distinction</div><div class="sc-lbl">MBA Capstone</div></div>
+  </div>
+</section>
+
+<!-- ═══ PAGE 2 — ABOUT ═══ -->
+<section id="page2">
+  <div class="p2-inner">
+    <div class="p2-grid">
+      <div>
+        <div class="sec-lbl reveal">About Me</div>
+        <h2 class="about-h reveal">Where bold <span class="hi">ideas</span><br/>meet <span class="un">real results.</span></h2>
+        <p class="about-txt reveal rd1">I'm a marketing professional with an MBA in Global Marketing from the University of South Wales. I thrive at the intersection of creative instinct and data-driven thinking — building campaigns that are not just beautiful, but measurably effective.</p>
+        <p class="about-txt reveal rd2">Based in Wales with full right to work in the UK, I bring international perspective and a genuine passion for brands that make people feel something. Open to all opportunities — in-person, hybrid, or remote.</p>
+        <div class="pull-q reveal rd2"><p>"The best marketing doesn't feel like marketing — it feels like a story you can't stop reading."</p></div>
+        <div class="edu-stack">
+          <div class="edu-card reveal rd3"><div class="edu-ico ei1">🎓</div><div><div class="edu-deg">MBA — Global Marketing</div><div class="edu-sch">University of South Wales, Wales, UK</div><div class="edu-dt">Jun 2024 – Oct 2025 · Capstone: Distinction</div></div></div>
+          <div class="edu-card reveal rd4"><div class="edu-ico ei2">📚</div><div><div class="edu-deg">BA English Honours</div><div class="edu-sch">University of Delhi, India</div><div class="edu-dt">Jun 2021 – May 2024</div></div></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="skills-h reveal"><span>Skills</span> & Expertise</h3>
+        <div class="sk-block reveal rd1">
+          <div class="sk-lbl">Marketing Skills</div>
+          <div class="sk-row"><span class="sk-name">Social Media & Campaigns</span><div class="sk-dots"><div class="sd f"></div><div class="sd f"></div><div class="sd f"></div><div class="sd f"></div><div class="sd h"></div></div></div>
+          <div class="sk-row"><span class="sk-name">Brand Storytelling & Visual Design</span><div class="sk-dots"><div class="sd f"></div><div class="sd f"></div><div class="sd f"></div><div class="sd f"></div><div class="sd h"></div></div></div>
+          <div class="sk-row"><span class="sk-name">Copywriting & Content Planning</span><div class="sk-dots"><div class="sd f"></div><div class="sd f"></div><div class="sd f"></div><div class="sd f"></div><div class="sd"></div></div></div>
+          <div class="sk-row"><span class="sk-name">Performance Analytics</span><div class="sk-dots"><div class="sd f"></div><div class="sd f"></div><div class="sd f"></div><div class="sd h"></div><div class="sd"></div></div></div>
+        </div>
+        <div class="sk-block reveal rd2">
+          <div class="sk-lbl">Tools & Software</div>
+          <div class="tool-cloud">
+            <span class="tc tc-t">Canva</span><span class="tc tc-t">Adobe Illustrator</span><span class="tc tc-t">Photoshop</span>
+            <span class="tc tc-s">Mailchimp</span><span class="tc tc-s">Meta Business Suite</span>
+            <span class="tc tc-u">Google Ads</span><span class="tc tc-u">Excel</span>
+            <span class="tc tc-r">CMS Platforms</span>
+          </div>
+        </div>
+        <div class="sk-block reveal rd3">
+          <div class="sk-lbl">Soft Skills</div>
+          <div class="tool-cloud">
+            <span class="tc tc-s">Stakeholder Communication</span><span class="tc tc-t">Creative Direction</span>
+            <span class="tc tc-u">Project Management</span><span class="tc tc-r">Consumer Insight</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PAGE 3 — CAMPAIGNS ═══ -->
+<section id="page3">
+  <div class="p3-hdr reveal">
+    <div>
+      <div class="sec-lbl" style="margin-bottom:.8rem;">Selected Work</div>
+      <h2 class="p3-big">Campaigns that<br/><span class="it">got results.</span></h2>
+    </div>
+    <p class="p3-sub">Real execution from ideation to analytics — strategy to scroll-stopping content.</p>
+  </div>
+
+  <div class="campaigns">
+
+    <!-- ── 01: AriSTa ── -->
+    <div class="camp reveal">
+      <div class="camp-info">
+        <div class="camp-no">01 / 04</div>
+        <div class="camp-tag ct-terra">Social Media Campaign</div>
+        <h3 class="camp-title">AriSTa <em>Helmet Awareness</em> Campaign</h3>
+        <p class="camp-desc">Managed end-to-end social media execution for a road safety brand campaign. Created and scheduled 15+ posts and reels across Instagram, Facebook, and LinkedIn — growing reach by 30%+ through trend-led, audience-focused content strategy backed by real-time analytics.</p>
+        <div class="camp-metrics" style="background:var(--terra-pale);">
+          <div class="cm-i"><div class="cm-n" style="color:var(--terra);">30%+</div><div class="cm-l">Reach Growth</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:var(--terra);">15+</div><div class="cm-l">Posts & Reels</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:var(--terra);">3</div><div class="cm-l">Platforms</div></div>
+        </div>
+        <div class="camp-tools"><span class="ctool">Canva</span><span class="ctool">Adobe Illustrator</span><span class="ctool">Mailchimp</span><span class="ctool">Excel</span></div>
+      </div>
+
+      <div class="camp-vis">
+        <div class="posts-showcase">
+
+          <!-- Post 1: Bold launch post -->
+          <div class="sp-post sp-post--main">
+            <div class="sp-inner" style="background:linear-gradient(145deg,#1a1a2e,#16213e,#0f3460);position:relative;overflow:hidden;">
+              <!-- Hero image banner -->
+              <div style="margin:-1rem -1rem 12px -1rem;height:130px;background:linear-gradient(135deg,#0f1a35,#1a1a2e);position:relative;overflow:hidden;border-radius:14px 14px 0 0;">
+                <svg viewBox="0 0 320 130" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;">
+                  <!-- road / night scene -->
+                  <rect width="320" height="130" fill="url(#nightsky)"/>
+                  <defs>
+                    <linearGradient id="nightsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#060d1f"/><stop offset="100%" stop-color="#0f2040"/></linearGradient>
+                    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1a2540"/><stop offset="100%" stop-color="#0d1525"/></linearGradient>
+                    <linearGradient id="helmetGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF6B4A"/><stop offset="100%" stop-color="#C0392B"/></linearGradient>
+                  </defs>
+                  <!-- stars -->
+                  <circle cx="30" cy="15" r="1" fill="white" opacity=".6"/><circle cx="80" cy="8" r="1.2" fill="white" opacity=".8"/><circle cx="140" cy="20" r=".8" fill="white" opacity=".5"/><circle cx="200" cy="10" r="1" fill="white" opacity=".7"/><circle cx="260" cy="18" r="1.2" fill="white" opacity=".6"/><circle cx="300" cy="6" r=".9" fill="white" opacity=".5"/><circle cx="50" cy="30" r=".7" fill="white" opacity=".4"/><circle cx="170" cy="5" r=".8" fill="white" opacity=".6"/>
+                  <!-- road surface -->
+                  <rect x="0" y="90" width="320" height="40" fill="url(#roadGrad)"/>
+                  <!-- road markings -->
+                  <rect x="150" y="92" width="20" height="5" rx="2" fill="rgba(255,255,255,.15)"/>
+                  <rect x="150" y="102" width="20" height="5" rx="2" fill="rgba(255,255,255,.15)"/>
+                  <rect x="150" y="112" width="20" height="5" rx="2" fill="rgba(255,255,255,.15)"/>
+                  <rect x="150" y="122" width="20" height="5" rx="2" fill="rgba(255,255,255,.15)"/>
+                  <!-- horizon glow -->
+                  <ellipse cx="160" cy="90" rx="120" ry="18" fill="rgba(255,76,41,.12)"/>
+                  <!-- motorcycle silhouette -->
+                  <!-- back wheel -->
+                  <circle cx="110" cy="100" r="22" fill="none" stroke="#2a3550" stroke-width="8"/>
+                  <circle cx="110" cy="100" r="10" fill="#1a2540"/>
+                  <!-- front wheel -->
+                  <circle cx="210" cy="102" r="20" fill="none" stroke="#2a3550" stroke-width="8"/>
+                  <circle cx="210" cy="102" r="9" fill="#1a2540"/>
+                  <!-- frame -->
+                  <path d="M110 100 L145 72 L190 70 L210 102" stroke="#3a4560" stroke-width="6" fill="none" stroke-linecap="round"/>
+                  <path d="M145 72 L155 90 L110 100" stroke="#3a4560" stroke-width="5" fill="none"/>
+                  <!-- seat -->
+                  <ellipse cx="163" cy="70" rx="28" ry="7" fill="#2a3a55"/>
+                  <!-- rider silhouette -->
+                  <ellipse cx="162" cy="62" rx="12" ry="14" fill="#1e2d45"/>
+                  <!-- HELMET — centrepiece, glowing -->
+                  <ellipse cx="162" cy="48" rx="18" ry="16" fill="url(#helmetGrad)" opacity=".95"/>
+                  <ellipse cx="162" cy="55" rx="18" ry="8" fill="#C0392B"/>
+                  <!-- visor -->
+                  <path d="M148 50 Q162 44 176 50 Q176 58 162 60 Q148 58 148 50Z" fill="rgba(100,180,255,.25)" stroke="rgba(100,180,255,.4)" stroke-width=".8"/>
+                  <!-- helmet shine -->
+                  <ellipse cx="154" cy="42" rx="5" ry="3" fill="rgba(255,255,255,.2)" transform="rotate(-20,154,42)"/>
+                  <!-- glow around helmet -->
+                  <circle cx="162" cy="48" r="26" fill="none" stroke="rgba(255,76,41,.3)" stroke-width="4"/>
+                  <circle cx="162" cy="48" r="32" fill="none" stroke="rgba(255,76,41,.12)" stroke-width="3"/>
+                  <!-- headlight beam -->
+                  <path d="M210 90 L270 75 L270 100 Z" fill="rgba(255,240,150,.08)"/>
+                  <circle cx="215" cy="92" r="5" fill="rgba(255,240,150,.6)"/>
+                  <!-- speed lines -->
+                  <line x1="20" y1="85" x2="70" y2="85" stroke="rgba(255,76,41,.4)" stroke-width="1.5" stroke-dasharray="4,3"/>
+                  <line x1="10" y1="79" x2="50" y2="79" stroke="rgba(255,76,41,.25)" stroke-width="1" stroke-dasharray="3,4"/>
+                  <line x1="25" y1="91" x2="60" y2="91" stroke="rgba(255,76,41,.2)" stroke-width="1" stroke-dasharray="2,5"/>
+                </svg>
+                <!-- overlay gradient so text below reads clearly -->
+                <div style="position:absolute;bottom:0;left:0;right:0;height:40px;background:linear-gradient(to bottom,transparent,#1a1a2e);"></div>
+                <!-- campaign label top-left -->
+                <div style="position:absolute;top:8px;left:10px;font-family:'DM Mono',monospace;font-size:.38rem;letter-spacing:.18em;color:rgba(255,255,255,.55);text-transform:uppercase;background:rgba(0,0,0,.4);padding:2px 7px;border-radius:3px;">AriSTa Safety · Campaign Visual</div>
+              </div>
+              <!-- background helmet silhouette -->
+              <div style="position:absolute;right:-10px;bottom:-10px;font-size:7rem;opacity:.07;line-height:1;">🪖</div>
+              <!-- top bar -->
+              <div style="display:flex;align-items:center;gap:6px;margin-bottom:12px;">
+                <div style="width:6px;height:6px;border-radius:50%;background:#FF4C29;"></div>
+                <span style="font-family:'DM Mono',monospace;font-size:.45rem;letter-spacing:.15em;color:rgba(255,255,255,.4);text-transform:uppercase;">AriSTa Safety · Campaign</span>
+              </div>
+              <!-- headline -->
+              <div style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#fff;line-height:1.1;margin-bottom:8px;">Every Ride<br/><span style="color:#FF4C29;font-style:italic;">Deserves<br/>a Helmet.</span></div>
+              <!-- stat pill -->
+              <div style="display:inline-flex;align-items:center;gap:6px;background:rgba(255,76,41,.15);border:1px solid rgba(255,76,41,.4);border-radius:100px;padding:4px 10px;margin:8px 0;">
+                <div style="width:5px;height:5px;border-radius:50%;background:#FF4C29;"></div>
+                <span style="font-family:'DM Mono',monospace;font-size:.42rem;color:#FF9B8A;letter-spacing:.1em;">67% FEWER FATALITIES WITH A HELMET</span>
+              </div>
+              <!-- body copy -->
+              <p style="font-size:.52rem;color:rgba(255,255,255,.6);line-height:1.6;margin:8px 0 10px;">Launching our national helmet awareness campaign. Because the right gear isn't optional — it's the difference that saves lives.</p>
+              <!-- hashtags -->
+              <div style="font-family:'DM Mono',monospace;font-size:.4rem;color:rgba(255,76,41,.7);letter-spacing:.06em;">#WearIt #AriSTaSafety #HelmetAwareness #RideSafe</div>
+              <!-- engagement bar -->
+              <div style="display:flex;gap:10px;margin-top:12px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08);">
+                <span style="font-size:.45rem;color:rgba(255,255,255,.4);">❤️ 2,847</span>
+                <span style="font-size:.45rem;color:rgba(255,255,255,.4);">💬 143</span>
+                <span style="font-size:.45rem;color:rgba(255,255,255,.4);">↗️ 892 shares</span>
+              </div>
+            </div>
+            <div class="sp-label">Campaign Launch Post · Instagram</div>
+          </div>
+
+          <!-- Post 2: Stat infographic -->
+          <div class="sp-post">
+            <div class="sp-inner" style="background:#fff4f1;position:relative;overflow:hidden;">
+              <div style="position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(to right,#FF4C29,#FF8C6A,#FFB347);"></div>
+              <!-- image banner -->
+              <div style="margin:4px -1rem 12px -1rem;height:100px;position:relative;overflow:hidden;">
+                <svg viewBox="0 0 320 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                  <defs>
+                    <linearGradient id="statBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fff4f1"/><stop offset="100%" stop-color="#ffe8e0"/></linearGradient>
+                  </defs>
+                  <rect width="320" height="100" fill="url(#statBg)"/>
+                  <!-- decorative rings -->
+                  <circle cx="260" cy="50" r="60" fill="none" stroke="rgba(255,76,41,.08)" stroke-width="20"/>
+                  <circle cx="260" cy="50" r="38" fill="none" stroke="rgba(255,76,41,.12)" stroke-width="14"/>
+                  <!-- big 67% text in background -->
+                  <text x="50%" y="62" text-anchor="middle" font-family="Georgia,serif" font-size="72" font-weight="900" fill="rgba(255,76,41,.07)">67%</text>
+                  <!-- two helmets side by side — one lit, one dark -->
+                  <!-- helmet 1 (without = dark/grey) -->
+                  <ellipse cx="95" cy="52" rx="28" ry="24" fill="#d0cdc8"/>
+                  <ellipse cx="95" cy="63" rx="28" ry="11" fill="#b8b5b0"/>
+                  <path d="M70 57 Q95 49 120 57 Q120 67 95 70 Q70 67 70 57Z" fill="rgba(60,60,60,.3)"/>
+                  <text x="95" y="37" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.4)" font-family="sans-serif">❌</text>
+                  <text x="95" y="87" text-anchor="middle" font-size="8" fill="#999" font-family="sans-serif">Without</text>
+                  <!-- vs divider -->
+                  <line x1="158" y1="20" x2="158" y2="85" stroke="rgba(255,76,41,.2)" stroke-width="1.5" stroke-dasharray="4,3"/>
+                  <text x="160" y="55" text-anchor="middle" font-size="9" fill="rgba(255,76,41,.5)" font-family="sans-serif" font-weight="bold">VS</text>
+                  <!-- helmet 2 (with = bright red/orange) -->
+                  <ellipse cx="225" cy="50" rx="30" ry="26" fill="#FF4C29"/>
+                  <ellipse cx="225" cy="62" rx="30" ry="12" fill="#C0392B"/>
+                  <path d="M198 56 Q225 48 252 56 Q252 66 225 69 Q198 66 198 56Z" fill="rgba(100,180,255,.25)" stroke="rgba(100,200,255,.4)" stroke-width=".8"/>
+                  <ellipse cx="214" cy="43" rx="7" ry="4" fill="rgba(255,255,255,.25)" transform="rotate(-20,214,43)"/>
+                  <!-- glow -->
+                  <circle cx="225" cy="50" r="38" fill="none" stroke="rgba(255,76,41,.25)" stroke-width="4"/>
+                  <text x="225" y="35" text-anchor="middle" font-size="10" fill="rgba(255,255,255,.7)" font-family="sans-serif">✓</text>
+                  <text x="225" y="87" text-anchor="middle" font-size="8" fill="#FF4C29" font-family="sans-serif" font-weight="bold">With Helmet</text>
+                  <!-- arrow showing 67% safer -->
+                  <path d="M128 52 L148 52" stroke="#FF4C29" stroke-width="2" marker-end="url(#arr)"/>
+                </svg>
+                <div style="position:absolute;bottom:0;left:0;right:0;height:20px;background:linear-gradient(to bottom,transparent,#fff4f1);"></div>
+              </div>
+              <div style="font-family:'DM Mono',monospace;font-size:.4rem;letter-spacing:.18em;color:#FF4C29;text-transform:uppercase;margin-bottom:8px;">Did You Know?</div>
+              <!-- big stat -->
+              <div style="text-align:center;padding:10px 0;">
+                <div style="font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:#FF4C29;line-height:1;">67%</div>
+                <div style="font-family:'DM Mono',monospace;font-size:.45rem;color:#333;letter-spacing:.08em;margin-top:4px;">REDUCTION IN FATAL HEAD INJURIES</div>
+              </div>
+              <!-- divider -->
+              <div style="height:1px;background:rgba(255,76,41,.12);margin:8px 0;"></div>
+              <!-- supporting stats row -->
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0;">
+                <div style="background:#fff;border-radius:8px;padding:6px;text-align:center;border:1px solid rgba(255,76,41,.1);">
+                  <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:#FF4C29;">15+</div>
+                  <div style="font-size:.38rem;color:#888;font-family:sans-serif;">Posts Created</div>
+                </div>
+                <div style="background:#fff;border-radius:8px;padding:6px;text-align:center;border:1px solid rgba(255,76,41,.1);">
+                  <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:#FF4C29;">30%+</div>
+                  <div style="font-size:.38rem;color:#888;font-family:sans-serif;">Reach Growth</div>
+                </div>
+              </div>
+              <div style="font-family:'DM Mono',monospace;font-size:.38rem;color:rgba(255,76,41,.6);letter-spacing:.06em;text-align:center;">#AriSTaSafety #HelmetFacts #RideProtected</div>
+              <!-- ig handle -->
+              <div style="display:flex;align-items:center;gap:5px;margin-top:8px;">
+                <div style="width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#FF4C29,#FFB347);"></div>
+                <span style="font-family:'DM Mono',monospace;font-size:.4rem;color:#555;">arista_safety</span>
+              </div>
+            </div>
+            <div class="sp-label">Stat Infographic · Instagram & LinkedIn</div>
+          </div>
+
+          <!-- Post 3: Story/Reel CTA -->
+          <div class="sp-post sp-post--story">
+            <div class="sp-inner" style="background:#0d0d0d;position:relative;overflow:hidden;aspect-ratio:9/16;display:flex;flex-direction:column;padding:0;">
+
+              <!-- TOP SECTION: full-bleed visual -->
+              <div style="position:relative;flex:1.4;overflow:hidden;background:linear-gradient(160deg,#1a0500,#3d0c00,#7a1a00);">
+
+                <!-- animated grain texture overlay -->
+                <div style="position:absolute;inset:0;background-image:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22><filter id=%22n%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%220.9%22 numOctaves=%224%22 stitchTiles=%22stitch%22/><feColorMatrix type=%22saturate%22 values=%220%22/></filter><rect width=%22200%22 height=%22200%22 filter=%22url(%23n)%22 opacity=%22.04%22/></svg>');opacity:.5;"></div>
+
+                <!-- big halftone-style circle behind helmet -->
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-52%);width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(255,76,41,.35) 0%,transparent 70%);"></div>
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-52%);width:130px;height:130px;border-radius:50%;border:1px solid rgba(255,76,41,.2);"></div>
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-52%);width:100px;height:100px;border-radius:50%;border:1px solid rgba(255,76,41,.15);"></div>
+
+                <!-- decorative diagonal lines top-right -->
+                <svg style="position:absolute;top:0;right:0;width:80px;height:80px;opacity:.15;" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="80" y1="0" x2="0" y2="80" stroke="#FF4C29" stroke-width="1"/>
+                  <line x1="80" y1="20" x2="20" y2="80" stroke="#FF4C29" stroke-width="1"/>
+                  <line x1="80" y1="40" x2="40" y2="80" stroke="#FF4C29" stroke-width="1"/>
+                  <line x1="80" y1="60" x2="60" y2="80" stroke="#FF4C29" stroke-width="1"/>
+                </svg>
+
+                <!-- LARGE helmet SVG, centred -->
+                <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-54%);width:120px;height:120px;">
+                  <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                    <!-- shadow -->
+                    <ellipse cx="60" cy="108" rx="32" ry="6" fill="rgba(0,0,0,.4)"/>
+                    <!-- helmet dome -->
+                    <ellipse cx="60" cy="58" rx="40" ry="36" fill="#FF4C29"/>
+                    <ellipse cx="60" cy="58" rx="40" ry="36" fill="url(#helmetShade)"/>
+                    <defs>
+                      <radialGradient id="helmetShade" cx="35%" cy="30%" r="65%">
+                        <stop offset="0%" stop-color="rgba(255,150,100,.5)"/>
+                        <stop offset="100%" stop-color="rgba(120,20,0,.6)"/>
+                      </radialGradient>
+                      <radialGradient id="visorGrad" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="rgba(80,160,255,.4)"/>
+                        <stop offset="100%" stop-color="rgba(20,60,120,.25)"/>
+                      </radialGradient>
+                    </defs>
+                    <!-- chin bar -->
+                    <ellipse cx="60" cy="80" rx="40" ry="14" fill="#C0392B"/>
+                    <!-- visor opening -->
+                    <path d="M26 68 Q60 58 94 68 Q94 84 60 88 Q26 84 26 68Z" fill="url(#visorGrad)" stroke="rgba(100,180,255,.3)" stroke-width="1"/>
+                    <!-- visor reflection -->
+                    <path d="M32 70 Q48 65 68 68" stroke="rgba(255,255,255,.2)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                    <!-- vents top -->
+                    <rect x="46" y="28" width="4" height="10" rx="2" fill="rgba(0,0,0,.3)"/>
+                    <rect x="54" y="25" width="4" height="12" rx="2" fill="rgba(0,0,0,.3)"/>
+                    <rect x="62" y="28" width="4" height="10" rx="2" fill="rgba(0,0,0,.3)"/>
+                    <!-- main shine -->
+                    <ellipse cx="44" cy="42" rx="10" ry="6" fill="rgba(255,255,255,.22)" transform="rotate(-30,44,42)"/>
+                    <!-- small sparkles -->
+                    <text x="95" y="30" font-size="12" fill="rgba(255,220,100,.8)">✦</text>
+                    <text x="15" y="40" font-size="9" fill="rgba(255,220,100,.5)">✦</text>
+                    <text x="100" y="55" font-size="7" fill="rgba(255,255,255,.4)">·</text>
+                  </svg>
+                </div>
+
+                <!-- top bar: instagram handle + progress bars -->
+                <div style="position:absolute;top:0;left:0;right:0;padding:10px 12px;">
+                  <div style="display:flex;align-items:center;gap:6px;margin-bottom:6px;">
+                    <div style="width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#FF4C29,#FF8C6A);border:1.5px solid rgba(255,255,255,.5);"></div>
+                    <span style="font-family:'DM Mono',monospace;font-size:.42rem;color:rgba(255,255,255,.9);font-weight:500;letter-spacing:.04em;">arista_safety</span>
+                    <span style="font-family:'DM Mono',monospace;font-size:.38rem;color:rgba(255,255,255,.4);margin-left:auto;">3/5</span>
+                  </div>
+                  <!-- story progress bars -->
+                  <div style="display:flex;gap:3px;">
+                    <div style="flex:1;height:2px;border-radius:1px;background:rgba(255,255,255,.9);"></div>
+                    <div style="flex:1;height:2px;border-radius:1px;background:rgba(255,255,255,.9);"></div>
+                    <div style="flex:1;height:2px;border-radius:1px;background:rgba(255,255,255,.4);"></div>
+                    <div style="flex:1;height:2px;border-radius:1px;background:rgba(255,255,255,.25);"></div>
+                    <div style="flex:1;height:2px;border-radius:1px;background:rgba(255,255,255,.25);"></div>
+                  </div>
+                </div>
+
+                <!-- CAMPAIGN badge bottom-left of image -->
+                <div style="position:absolute;bottom:10px;left:12px;display:inline-flex;align-items:center;gap:5px;background:rgba(0,0,0,.5);backdrop-filter:blur(6px);border:1px solid rgba(255,76,41,.4);border-radius:4px;padding:4px 8px;">
+                  <div style="width:5px;height:5px;border-radius:50%;background:#FF4C29;"></div>
+                  <span style="font-family:'DM Mono',monospace;font-size:.38rem;color:rgba(255,255,255,.8);letter-spacing:.14em;text-transform:uppercase;">AriSTa Safety Campaign</span>
+                </div>
+              </div>
+
+              <!-- BOTTOM SECTION: text + CTA -->
+              <div style="background:#0d0d0d;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px;">
+
+                <!-- eyebrow -->
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <div style="width:18px;height:1px;background:#FF4C29;"></div>
+                  <span style="font-family:'DM Mono',monospace;font-size:.38rem;letter-spacing:.2em;color:#FF4C29;text-transform:uppercase;">Helmet Awareness · India</span>
+                </div>
+
+                <!-- headline -->
+                <div style="font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:900;color:#fff;line-height:1.1;">
+                  Your Helmet.<br/><span style="font-style:italic;color:#FF6B4A;">Your Story.<br/>Your Life.</span>
+                </div>
+
+                <!-- body -->
+                <p style="font-size:.47rem;color:rgba(255,255,255,.55);line-height:1.7;margin:0;">One choice. Every ride. The difference between coming home — and not.</p>
+
+                <!-- stats row -->
+                <div style="display:flex;gap:8px;">
+                  <div style="flex:1;background:rgba(255,76,41,.1);border:1px solid rgba(255,76,41,.25);border-radius:6px;padding:6px;text-align:center;">
+                    <div style="font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:#FF4C29;line-height:1;">67%</div>
+                    <div style="font-family:'DM Mono',monospace;font-size:.32rem;color:rgba(255,255,255,.4);margin-top:1px;letter-spacing:.06em;">FEWER FATALITIES</div>
+                  </div>
+                  <div style="flex:1;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:6px;text-align:center;">
+                    <div style="font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:rgba(255,255,255,.8);line-height:1;">15+</div>
+                    <div style="font-family:'DM Mono',monospace;font-size:.32rem;color:rgba(255,255,255,.4);margin-top:1px;letter-spacing:.06em;">POSTS CREATED</div>
+                  </div>
+                  <div style="flex:1;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:6px;padding:6px;text-align:center;">
+                    <div style="font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:rgba(255,255,255,.8);line-height:1;">30%+</div>
+                    <div style="font-family:'DM Mono',monospace;font-size:.32rem;color:rgba(255,255,255,.4);margin-top:1px;letter-spacing:.06em;">REACH GROWTH</div>
+                  </div>
+                </div>
+
+                <!-- CTA button -->
+                <div style="background:#FF4C29;border-radius:6px;padding:8px 0;text-align:center;margin-top:2px;">
+                  <span style="font-family:'DM Mono',monospace;font-size:.45rem;color:#fff;letter-spacing:.16em;text-transform:uppercase;font-weight:500;">Wear It. Own It. ↑</span>
+                </div>
+
+                <!-- hashtags -->
+                <div style="font-family:'DM Mono',monospace;font-size:.34rem;color:rgba(255,76,41,.5);letter-spacing:.06em;text-align:center;">#WearIt #AriSTa #HelmetAwareness #RideSafe</div>
+              </div>
+
+            </div>
+            <div class="sp-label">Instagram Reel · Redesigned Creative</div>
+          </div>
+
+        </div>
+        <!-- reach badge floating -->
+        <div style="display:inline-flex;align-items:center;gap:8px;background:var(--terra);color:white;border-radius:100px;padding:6px 16px;font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.08em;margin-top:1.2rem;box-shadow:0 4px 16px rgba(201,75,42,.35);">
+          <div style="width:7px;height:7px;border-radius:50%;background:#4ADE80;animation:pulse 2s infinite;"></div>
+          Campaign reached 30%+ more audience across 3 platforms
+        </div>
+      </div>
+    </div>
+
+    <div class="camp-divider"></div>
+
+    <!-- ── 02: Geely ── -->
+    <div class="camp reveal">
+      <div class="camp-vis">
+        <div style="position:relative;">
+          <!-- Presentation slide mockup -->
+          <div class="deck">
+            <div class="deck-bar">
+              <div class="deck-dots"><div class="dd dd1"></div><div class="dd dd2"></div><div class="dd dd3"></div></div>
+              <div class="deck-ttl">Geely Global Marketing Strategy · Kanak Jaswal</div>
+            </div>
+            <div class="deck-body">
+              <div class="deck-l">
+                <div class="deck-tag">Brand Positioning Framework</div>
+                <div class="deck-h">Geely Automotive<br/>Global Market Entry</div>
+                <div class="deck-bars">
+                  <div class="db"><span class="db-lbl">UK Market</span><div class="db-trk"><div class="db-fill" style="width:78%;background:var(--terra);"></div></div></div>
+                  <div class="db"><span class="db-lbl">EU Market</span><div class="db-trk"><div class="db-fill" style="width:62%;background:var(--sage);"></div></div></div>
+                  <div class="db"><span class="db-lbl">Asia Pacific</span><div class="db-trk"><div class="db-fill" style="width:91%;background:var(--sun);"></div></div></div>
+                  <div class="db"><span class="db-lbl">US Market</span><div class="db-trk"><div class="db-fill" style="width:44%;background:var(--rose);"></div></div></div>
+                </div>
+              </div>
+              <div class="deck-r" style="width:95px;display:flex;flex-direction:column;gap:5px;justify-content:center;">
+                <div style="font-family:'DM Mono',monospace;font-size:.32rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:2px;">Score</div>
+                <div style="background:var(--terra-pale);border-radius:5px;padding:4px 6px;display:flex;justify-content:space-between;align-items:center;">
+                  <span style="font-size:.38rem;color:var(--terra);font-family:sans-serif;">Brand</span>
+                  <span style="font-family:'Playfair Display',serif;font-size:.78rem;font-weight:700;color:var(--terra);">A+</span>
+                </div>
+                <div style="background:var(--sage-pale);border-radius:5px;padding:4px 6px;display:flex;justify-content:space-between;align-items:center;">
+                  <span style="font-size:.38rem;color:var(--sage);font-family:sans-serif;">Market</span>
+                  <span style="font-family:'Playfair Display',serif;font-size:.78rem;font-weight:700;color:var(--sage);">A</span>
+                </div>
+                <div style="background:var(--sun-pale);border-radius:5px;padding:4px 6px;display:flex;justify-content:space-between;align-items:center;">
+                  <span style="font-size:.38rem;color:#8A6A10;font-family:sans-serif;">Consumer</span>
+                  <span style="font-family:'Playfair Display',serif;font-size:.78rem;font-weight:700;color:#8A6A10;">A+</span>
+                </div>
+                <div style="background:var(--rose-pale);border-radius:5px;padding:4px 6px;display:flex;justify-content:space-between;align-items:center;">
+                  <span style="font-size:.38rem;color:var(--rose);font-family:sans-serif;">Digital</span>
+                  <span style="font-family:'Playfair Display',serif;font-size:.78rem;font-weight:700;color:var(--rose);">A</span>
+                </div>
+              </div>
+            </div>
+            <div class="deck-foot">
+              <div class="df-brand">Kanak Jaswal · MBA Global Marketing · 2025</div>
+              <div class="df-pg">Awarded: Distinction ⭐</div>
+            </div>
+          </div>
+          <div class="sticker" style="top:-12px;right:-12px;background:var(--sage-pale);color:var(--sage);transform:rotate(3deg);font-size:1rem;">Distinction ⭐</div>
+          <div class="handnote" style="bottom:-18px;left:0;transform:rotate(2deg);">awarded top marks ✏️</div>
+        </div>
+      </div>
+      <div class="camp-info">
+        <div class="camp-no">02 / 04</div>
+        <div class="camp-tag ct-sage">Global Marketing Strategy</div>
+        <h3 class="camp-title"><em>Geely Automotive</em><br/>Capstone Project</h3>
+        <p class="camp-desc">Developed a comprehensive global brand positioning strategy for Geely Automotive through in-depth consumer analysis, competitive research, and market entry frameworks. Translated raw data into a visually compelling presentation that earned a Distinction — the highest grade available at MBA level.</p>
+        <div class="camp-metrics" style="background:var(--sage-pale);">
+          <div class="cm-i"><div class="cm-n" style="color:var(--sage);">A+</div><div class="cm-l">Distinction Award</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:var(--sage);">4</div><div class="cm-l">Markets Analysed</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:var(--sage);">MBA</div><div class="cm-l">Level Project</div></div>
+        </div>
+        <div class="camp-tools"><span class="ctool">Market Research</span><span class="ctool">Consumer Analysis</span><span class="ctool">Brand Strategy</span><span class="ctool">Data Visualisation</span></div>
+      </div>
+    </div>
+
+    <div class="camp-divider"></div>
+
+    <!-- ── 03: Pune Road Safety ── -->
+    <div class="camp reveal">
+      <div class="camp-info">
+        <div class="camp-no">03 / 04</div>
+        <div class="camp-tag ct-sun">Research & Data Analytics</div>
+        <h3 class="camp-title">Road Safety &<br/><em>Traffic Awareness</em> — Pune</h3>
+        <p class="camp-desc">Led primary research on urban traffic congestion in collaboration with Pune Police and a 27-member team. Collected, analysed, and visualised 200+ survey responses — translating raw data into an actionable public safety report using Excel and Google Forms.</p>
+        <div class="camp-metrics" style="background:var(--sun-pale);">
+          <div class="cm-i"><div class="cm-n" style="color:#A07B10;">200+</div><div class="cm-l">Survey Responses</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:#A07B10;">27</div><div class="cm-l">Team Members</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:#A07B10;">🏛️</div><div class="cm-l">Submitted to Police</div></div>
+        </div>
+        <div class="camp-tools"><span class="ctool">Excel</span><span class="ctool">Google Forms</span><span class="ctool">Data Visualisation</span><span class="ctool">Research Design</span></div>
+      </div>
+      <div class="camp-vis">
+        <div class="posts-showcase">
+
+          <!-- Post 1: Research infographic -->
+          <div class="sp-post sp-post--main">
+            <div class="sp-inner" style="background:#FFFBF0;position:relative;overflow:hidden;">
+              <div style="position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(to right,#E8B84B,#C94B2A,#4A7055);"></div>
+              <!-- aerial city/road image -->
+              <div style="margin:4px -1rem 12px -1rem;height:95px;position:relative;overflow:hidden;">
+                <svg viewBox="0 0 320 95" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                  <defs>
+                    <linearGradient id="cityBg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e8e0d0"/><stop offset="100%" stop-color="#d4c8b0"/></linearGradient>
+                  </defs>
+                  <rect width="320" height="95" fill="url(#cityBg2)"/>
+                  <!-- aerial road grid -->
+                  <!-- main roads -->
+                  <rect x="0" y="42" width="320" height="11" fill="#bbb5a5"/>
+                  <rect x="148" y="0" width="12" height="95" fill="#bbb5a5"/>
+                  <!-- road markings horizontal -->
+                  <rect x="20" y="46" width="14" height="3" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="44" y="46" width="14" height="3" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="68" y="46" width="14" height="3" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="200" y="46" width="14" height="3" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="224" y="46" width="14" height="3" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="248" y="46" width="14" height="3" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <!-- road markings vertical -->
+                  <rect x="152" y="5" width="3" height="10" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="152" y="20" width="3" height="10" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="152" y="60" width="3" height="10" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <rect x="152" y="75" width="3" height="10" rx="1" fill="rgba(255,255,255,.5)"/>
+                  <!-- buildings top-left quadrant -->
+                  <rect x="10" y="5" width="35" height="30" rx="3" fill="#c8c0a8"/><rect x="12" y="7" width="31" height="26" rx="2" fill="#d4ccb4"/>
+                  <rect x="50" y="10" width="25" height="25" rx="2" fill="#b8b0a0"/>
+                  <rect x="80" y="8" width="40" height="28" rx="3" fill="#c0b8a4"/><rect x="82" y="10" width="36" height="24" rx="2" fill="#ccc4b0"/>
+                  <!-- buildings top-right -->
+                  <rect x="168" y="4" width="42" height="32" rx="3" fill="#c8c0a8"/><rect x="170" y="6" width="38" height="28" rx="2" fill="#d8d0b8"/>
+                  <rect x="216" y="8" width="30" height="26" rx="2" fill="#b8b2a2"/>
+                  <rect x="252" y="5" width="50" height="30" rx="3" fill="#c4bc9c"/>
+                  <!-- buildings bottom -->
+                  <rect x="8" y="60" width="40" height="28" rx="3" fill="#c0b8a4"/>
+                  <rect x="55" y="58" width="28" height="30" rx="2" fill="#b4ac9c"/>
+                  <rect x="88" y="62" width="45" height="26" rx="3" fill="#ccc4b0"/>
+                  <rect x="170" y="60" width="35" height="28" rx="3" fill="#c8c0ac"/>
+                  <rect x="212" y="58" width="48" height="30" rx="3" fill="#beb6a0"/>
+                  <rect x="266" y="62" width="46" height="26" rx="3" fill="#c4bca8"/>
+                  <!-- congestion hotspot markers -->
+                  <circle cx="154" cy="47" r="12" fill="rgba(201,75,42,.25)" stroke="#C94B2A" stroke-width="1.5"/>
+                  <circle cx="154" cy="47" r="6" fill="rgba(201,75,42,.5)"/>
+                  <circle cx="90" cy="47" r="8" fill="rgba(232,184,75,.3)" stroke="#E8B84B" stroke-width="1.2"/>
+                  <circle cx="240" cy="47" r="9" fill="rgba(201,75,42,.2)" stroke="#C94B2A" stroke-width="1"/>
+                  <!-- small cars -->
+                  <rect x="30" y="44" width="10" height="6" rx="2" fill="#C94B2A"/>
+                  <rect x="55" y="45" width="9" height="5" rx="2" fill="#E8B84B"/>
+                  <rect x="195" y="44" width="10" height="6" rx="2" fill="#4A7055"/>
+                  <rect x="270" y="45" width="9" height="5" rx="2" fill="#C94B2A"/>
+                  <!-- zone labels -->
+                  <text x="28" y="22" font-size="7" fill="rgba(100,80,60,.5)" font-family="monospace">Z1</text>
+                  <text x="183" y="20" font-size="7" fill="rgba(100,80,60,.5)" font-family="monospace">Z2</text>
+                  <text x="28" y="78" font-size="7" fill="rgba(100,80,60,.5)" font-family="monospace">Z3</text>
+                  <text x="183" y="78" font-size="7" fill="rgba(100,80,60,.5)" font-family="monospace">Z4</text>
+                  <!-- Pune label -->
+                  <rect x="95" y="55" width="50" height="14" rx="3" fill="rgba(255,255,255,.75)"/>
+                  <text x="120" y="65" text-anchor="middle" font-size="7" fill="#C94B2A" font-family="monospace" font-weight="bold">PUNE CITY</text>
+                </svg>
+                <div style="position:absolute;bottom:0;left:0;right:0;height:24px;background:linear-gradient(to bottom,transparent,#FFFBF0);"></div>
+                <div style="position:absolute;top:6px;right:8px;font-family:'DM Mono',monospace;font-size:.35rem;background:rgba(201,75,42,.9);color:white;padding:2px 6px;border-radius:3px;letter-spacing:.1em;">CONGESTION MAP</div>
+              </div>
+                <div>
+                  <div style="font-family:'DM Mono',monospace;font-size:.38rem;letter-spacing:.2em;color:#C94B2A;text-transform:uppercase;">Road Safety Initiative · Pune</div>
+                  <div style="font-family:'Playfair Display',serif;font-size:.95rem;font-weight:700;color:#1C2530;line-height:1.2;margin-top:2px;">Urban Traffic<br/>Awareness Report</div>
+                </div>
+                <div style="width:36px;height:36px;border-radius:8px;background:#E8B84B;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;">🏛️</div>
+              </div>
+              <div style="height:1px;background:rgba(232,184,75,.3);margin:8px 0;"></div>
+              <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;margin:8px 0;">
+                <div style="background:#fff;border-radius:8px;padding:7px 4px;text-align:center;border:1px solid rgba(232,184,75,.2);">
+                  <div style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:#E8B84B;line-height:1;">200+</div>
+                  <div style="font-size:.36rem;color:#888;margin-top:2px;font-family:sans-serif;">Respondents</div>
+                </div>
+                <div style="background:#fff;border-radius:8px;padding:7px 4px;text-align:center;border:1px solid rgba(201,75,42,.15);">
+                  <div style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:#C94B2A;line-height:1;">27</div>
+                  <div style="font-size:.36rem;color:#888;margin-top:2px;font-family:sans-serif;">Team Members</div>
+                </div>
+                <div style="background:#fff;border-radius:8px;padding:7px 4px;text-align:center;border:1px solid rgba(74,112,85,.15);">
+                  <div style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:#4A7055;line-height:1;">6</div>
+                  <div style="font-size:.36rem;color:#888;margin-top:2px;font-family:sans-serif;">Zones Studied</div>
+                </div>
+              </div>
+              <div style="margin:8px 0 4px;">
+                <div style="font-family:'DM Mono',monospace;font-size:.38rem;color:#888;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;">Congestion Index by Zone</div>
+                <div style="display:flex;flex-direction:column;gap:4px;">
+                  <div style="display:flex;align-items:center;gap:6px;"><span style="font-size:.38rem;color:#666;width:20px;font-family:sans-serif;">Z1</span><div style="flex:1;height:6px;background:#f0ebe3;border-radius:3px;"><div style="width:85%;height:100%;background:#C94B2A;border-radius:3px;"></div></div><span style="font-size:.36rem;color:#C94B2A;font-family:'DM Mono',monospace;">85%</span></div>
+                  <div style="display:flex;align-items:center;gap:6px;"><span style="font-size:.38rem;color:#666;width:20px;font-family:sans-serif;">Z5</span><div style="flex:1;height:6px;background:#f0ebe3;border-radius:3px;"><div style="width:90%;height:100%;background:#E8B84B;border-radius:3px;"></div></div><span style="font-size:.36rem;color:#E8B84B;font-family:'DM Mono',monospace;">90%</span></div>
+                  <div style="display:flex;align-items:center;gap:6px;"><span style="font-size:.38rem;color:#666;width:20px;font-family:sans-serif;">Z3</span><div style="flex:1;height:6px;background:#f0ebe3;border-radius:3px;"><div style="width:75%;height:100%;background:#4A7055;border-radius:3px;"></div></div><span style="font-size:.36rem;color:#4A7055;font-family:'DM Mono',monospace;">75%</span></div>
+                </div>
+              </div>
+              <div style="font-family:'DM Mono',monospace;font-size:.38rem;color:rgba(201,75,42,.6);letter-spacing:.06em;margin-top:8px;">#RoadSafety #PuneTraffic #DataForChange #UrbanResearch</div>
+            </div>
+            <div class="sp-label">Research Infographic · LinkedIn</div>
+          </div>
+
+          <!-- Post 2: Community awareness post -->
+          <div class="sp-post">
+            <div class="sp-inner" style="background:linear-gradient(145deg,#0D1B2A,#1B2B3A);position:relative;overflow:hidden;">
+              <!-- image banner -->
+              <div style="margin:-1rem -1rem 12px -1rem;height:110px;position:relative;overflow:hidden;border-radius:14px 14px 0 0;">
+                <svg viewBox="0 0 320 110" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                  <defs>
+                    <linearGradient id="roadNight" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#060d18"/><stop offset="100%" stop-color="#0a1828"/></linearGradient>
+                    <radialGradient id="sunsetGlow" cx="50%" cy="40%" r="55%"><stop offset="0%" stop-color="rgba(232,184,75,.3)"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                  </defs>
+                  <rect width="320" height="110" fill="url(#roadNight)"/>
+                  <rect width="320" height="110" fill="url(#sunsetGlow)"/>
+                  <!-- horizon glow -->
+                  <ellipse cx="160" cy="65" rx="180" ry="30" fill="rgba(232,184,75,.12)"/>
+                  <!-- road perspective -->
+                  <path d="M0 110 L100 65 L220 65 L320 110Z" fill="#141f30"/>
+                  <!-- lane markings (perspective) -->
+                  <path d="M160 65 L155 110" stroke="rgba(255,255,255,.25)" stroke-width="2" stroke-dasharray="6,5"/>
+                  <path d="M160 65 L165 110" stroke="rgba(255,255,255,.25)" stroke-width="2" stroke-dasharray="6,5"/>
+                  <!-- road edges -->
+                  <line x1="100" y1="65" x2="0" y2="110" stroke="rgba(255,255,255,.1)" stroke-width="1.5"/>
+                  <line x1="220" y1="65" x2="320" y2="110" stroke="rgba(255,255,255,.1)" stroke-width="1.5"/>
+                  <!-- stars -->
+                  <circle cx="40" cy="12" r="1" fill="white" opacity=".5"/><circle cx="90" cy="5" r=".8" fill="white" opacity=".7"/><circle cx="160" cy="10" r="1.2" fill="white" opacity=".6"/><circle cx="240" cy="8" r=".9" fill="white" opacity=".5"/><circle cx="290" cy="15" r="1" fill="white" opacity=".4"/><circle cx="70" cy="25" r=".7" fill="white" opacity=".4"/><circle cx="200" cy="20" r=".8" fill="white" opacity=".5"/>
+                  <!-- sun/moon setting on horizon -->
+                  <circle cx="160" cy="65" r="16" fill="rgba(232,184,75,.45)"/>
+                  <circle cx="160" cy="65" r="10" fill="rgba(232,184,75,.7)"/>
+                  <!-- silhouette of people/pedestrians -->
+                  <!-- person 1 -->
+                  <circle cx="120" cy="75" r="5" fill="#0D1B2A"/>
+                  <rect x="117" y="80" width="6" height="14" rx="3" fill="#0D1B2A"/>
+                  <line x1="117" y1="87" x2="112" y2="95" stroke="#0D1B2A" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="123" y1="87" x2="128" y2="95" stroke="#0D1B2A" stroke-width="3" stroke-linecap="round"/>
+                  <!-- person 2 -->
+                  <circle cx="200" cy="74" r="5" fill="#0D1B2A"/>
+                  <rect x="197" y="79" width="6" height="14" rx="3" fill="#0D1B2A"/>
+                  <line x1="197" y1="86" x2="192" y2="94" stroke="#0D1B2A" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="203" y1="86" x2="208" y2="94" stroke="#0D1B2A" stroke-width="3" stroke-linecap="round"/>
+                  <!-- glowing amber warning triangle -->
+                  <polygon points="50,90 65,65 80,90" fill="rgba(232,184,75,.15)" stroke="rgba(232,184,75,.6)" stroke-width="1.5"/>
+                  <text x="65" y="84" text-anchor="middle" font-size="10" fill="rgba(232,184,75,.8)">!</text>
+                  <!-- glowing amber warning triangle right -->
+                  <polygon points="240,90 255,65 270,90" fill="rgba(232,184,75,.15)" stroke="rgba(232,184,75,.6)" stroke-width="1.5"/>
+                  <text x="255" y="84" text-anchor="middle" font-size="10" fill="rgba(232,184,75,.8)">!</text>
+                  <!-- bottom fade -->
+                  <rect x="0" y="80" width="320" height="30" fill="url(#roadNight)" opacity=".5"/>
+                </svg>
+                <div style="position:absolute;bottom:0;left:0;right:0;height:35px;background:linear-gradient(to bottom,transparent,#0D1B2A);"></div>
+                <div style="position:absolute;top:7px;left:10px;font-family:'DM Mono',monospace;font-size:.36rem;letter-spacing:.15em;color:rgba(232,184,75,.8);text-transform:uppercase;background:rgba(0,0,0,.5);padding:2px 7px;border-radius:3px;">Road Safety · Pune 2023</div>
+              </div>
+              <div style="position:absolute;bottom:-20px;right:-20px;width:100px;height:100px;border-radius:50%;background:rgba(232,184,75,.08);"></div>
+              <div style="position:absolute;top:-30px;left:-20px;width:80px;height:80px;border-radius:50%;background:rgba(201,75,42,.08);"></div>
+              <div style="font-family:'DM Mono',monospace;font-size:.38rem;letter-spacing:.18em;color:rgba(232,184,75,.7);text-transform:uppercase;margin-bottom:10px;">Awareness · Community Impact</div>
+              <div style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:#fff;line-height:1.2;margin-bottom:8px;">Safe Roads<br/>Begin With<br/><span style="color:#E8B84B;font-style:italic;">Awareness.</span></div>
+              <div style="background:rgba(232,184,75,.1);border-left:3px solid #E8B84B;border-radius:0 6px 6px 0;padding:8px 10px;margin:10px 0;">
+                <p style="font-size:.5rem;color:rgba(255,255,255,.8);line-height:1.65;font-style:italic;">"Traffic congestion isn't just an inconvenience — it's a public safety crisis. Our research across 6 zones in Pune reveals the patterns that put lives at risk daily."</p>
+                <div style="font-family:'DM Mono',monospace;font-size:.38rem;color:rgba(232,184,75,.6);margin-top:5px;">— Kanak Jaswal, Research Lead</div>
+              </div>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px;">
+                <div style="font-family:'DM Mono',monospace;font-size:.38rem;color:rgba(255,255,255,.35);letter-spacing:.06em;">#RoadSafety #DataDriven #PunePolice</div>
+                <div style="background:#E8B84B;border-radius:4px;padding:4px 8px;font-family:'DM Mono',monospace;font-size:.38rem;color:#1C2530;font-weight:600;letter-spacing:.06em;">Read Report →</div>
+              </div>
+            </div>
+            <div class="sp-label">Awareness Post · LinkedIn & Facebook</div>
+          </div>
+
+        </div>
+        <div style="display:inline-flex;align-items:center;gap:8px;background:#8A6A10;color:white;border-radius:100px;padding:6px 16px;font-family:'DM Mono',monospace;font-size:.58rem;letter-spacing:.08em;margin-top:1.2rem;box-shadow:0 4px 16px rgba(138,106,16,.3);">
+          📊 Data submitted to Pune Police · 200+ survey responses analysed
+        </div>
+      </div>
+    </div>
+
+    <div class="camp-divider"></div>
+
+    <!-- ── 04: Lifestyle Vision ── -->
+    <div class="camp reveal">
+      <div class="camp-vis">
+        <div class="posts-showcase">
+
+
+          <!-- POST 2: Trend Carousel Slide — bold type-led -->
+          <div class="sp-post">
+            <div class="sp-inner" style="padding:0;overflow:hidden;border-radius:14px;background:#F5F0E8;">
+              <svg viewBox="0 0 240 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;max-height:260px;">
+                <defs>
+                  <linearGradient id="trendBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5F0E8"/><stop offset="100%" stop-color="#EDE5D5"/></linearGradient>
+                  <linearGradient id="pinkBlob" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F2B5C5"/><stop offset="100%" stop-color="#E8899F"/></linearGradient>
+                </defs>
+                <rect width="240" height="280" fill="url(#trendBg)"/>
+
+                <!-- big decorative blob -->
+                <ellipse cx="180" cy="80" rx="90" ry="90" fill="url(#pinkBlob)" opacity=".35" transform="rotate(20,180,80)"/>
+                <ellipse cx="40" cy="220" rx="70" ry="70" fill="#C9A96E" opacity=".15"/>
+
+                <!-- top accent bar -->
+                <rect x="0" y="0" width="240" height="5" fill="#1a0a1a"/>
+
+                <!-- issue number -->
+                <text x="16" y="28" font-family="monospace" font-size="8" fill="rgba(26,10,26,.3)" letter-spacing="2">TREND REPORT · S/S 2025</text>
+
+                <!-- HUGE typographic element -->
+                <text x="12" y="95" font-family="Georgia,serif" font-size="68" font-weight="900" fill="rgba(26,10,26,.06)" letter-spacing="-2">SS</text>
+                <text x="12" y="160" font-family="Georgia,serif" font-size="68" font-weight="900" fill="rgba(26,10,26,.06)" letter-spacing="-2">25</text>
+
+                <!-- trend pill tags -->
+                <rect x="14" y="40" width="68" height="16" rx="8" fill="#1a0a1a"/>
+                <text x="48" y="51" text-anchor="middle" font-family="monospace" font-size="6" fill="white" letter-spacing="1">MINIMAL LUXE</text>
+
+                <rect x="90" y="40" width="58" height="16" rx="8" fill="#c9a96e"/>
+                <text x="119" y="51" text-anchor="middle" font-family="monospace" font-size="6" fill="white" letter-spacing="1">SOFT POWER</text>
+
+                <rect x="14" y="62" width="52" height="16" rx="8" fill="#E8899F"/>
+                <text x="40" y="73" text-anchor="middle" font-family="monospace" font-size="6" fill="white" letter-spacing="1">DOPAMINE</text>
+
+                <rect x="74" y="62" width="68" height="16" rx="8" fill="rgba(26,10,26,.08)"/>
+                <text x="108" y="73" text-anchor="middle" font-family="monospace" font-size="6" fill="#1a0a1a" letter-spacing="1">QUIET LUXURY</text>
+
+                <!-- main headline -->
+                <text x="14" y="110" font-family="Georgia,serif" font-size="22" font-weight="900" fill="#1a0a1a">The Trends</text>
+                <text x="14" y="135" font-family="Georgia,serif" font-size="22" font-weight="900" fill="#1a0a1a" font-style="italic">Shaping</text>
+                <text x="14" y="160" font-family="Georgia,serif" font-size="22" font-weight="900" fill="#c9a96e">You.</text>
+
+                <!-- body copy -->
+                <text x="14" y="180" font-family="sans-serif" font-size="6.5" fill="rgba(26,10,26,.55)">From boardroom to brunch — this season</text>
+                <text x="14" y="191" font-family="sans-serif" font-size="6.5" fill="rgba(26,10,26,.55)">is all about dressing with intention.</text>
+
+                <!-- divider -->
+                <line x1="14" y1="202" x2="226" y2="202" stroke="rgba(26,10,26,.1)" stroke-width=".8"/>
+
+                <!-- stat row -->
+                <text x="14" y="217" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#1a0a1a">12</text>
+                <text x="30" y="217" font-family="sans-serif" font-size="6" fill="rgba(26,10,26,.45)">Key Trends</text>
+                <text x="90" y="217" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#c9a96e">4</text>
+                <text x="102" y="217" font-family="sans-serif" font-size="6" fill="rgba(26,10,26,.45)">Aesthetics</text>
+                <text x="150" y="217" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#E8899F">∞</text>
+                <text x="162" y="217" font-family="sans-serif" font-size="6" fill="rgba(26,10,26,.45)">Possibilities</text>
+
+                <!-- bottom CTA bar -->
+                <rect x="0" y="242" width="240" height="38" fill="#1a0a1a"/>
+                <text x="120" y="257" text-anchor="middle" font-family="monospace" font-size="6" fill="rgba(255,255,255,.5)" letter-spacing="2">SWIPE FOR YOUR LOOK →</text>
+                <text x="120" y="273" text-anchor="middle" font-family="monospace" font-size="5.5" fill="rgba(201,169,110,.6)" letter-spacing="1">#TrendReport #FashionForward #Style2025</text>
+              </svg>
+            </div>
+            <div class="sp-label">Trend Carousel · Instagram Slide</div>
+          </div>
+
+          <!-- POST 3: GRWM / Beauty Lifestyle — rich visual -->
+          <div class="sp-post">
+            <div class="sp-inner" style="padding:0;overflow:hidden;border-radius:14px;background:#0e080f;">
+              <svg viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+                <defs>
+                  <radialGradient id="grwmBg" cx="50%" cy="30%" r="80%"><stop offset="0%" stop-color="#2a0f1e"/><stop offset="100%" stop-color="#0a0508"/></radialGradient>
+                  <radialGradient id="vanityGlow" cx="50%" cy="0%" r="60%"><stop offset="0%" stop-color="rgba(255,210,180,.25)"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                  <radialGradient id="mirrorGlow" cx="50%" cy="50%" r="55%"><stop offset="0%" stop-color="rgba(255,230,200,.18)"/><stop offset="100%" stop-color="transparent"/></radialGradient>
+                  <linearGradient id="mirrorFrame" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c9a96e"/><stop offset="50%" stop-color="#e8d0a0"/><stop offset="100%" stop-color="#8B6914"/></linearGradient>
+                  <linearGradient id="vanityTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a1a10"/><stop offset="100%" stop-color="#1a0e08"/></linearGradient>
+                  <linearGradient id="glassBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="rgba(255,240,220,.15)"/><stop offset="100%" stop-color="rgba(255,220,180,.05)"/></linearGradient>
+                  <linearGradient id="skinW" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#d4a07a"/><stop offset="100%" stop-color="#c08860"/></linearGradient>
+                  <filter id="bulbGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                  <filter id="glowSoft"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                  <linearGradient id="fadeToBlack" x1="0" y1="0" x2="0" y2="1"><stop offset="60%" stop-color="transparent"/><stop offset="100%" stop-color="#0e080f"/></linearGradient>
+                </defs>
+
+                <!-- background -->
+                <rect width="240" height="340" fill="url(#grwmBg)"/>
+                <rect width="240" height="340" fill="url(#vanityGlow)"/>
+
+                <!-- VANITY TABLE surface -->
+                <rect x="0" y="195" width="240" height="12" rx="2" fill="url(#vanityTop)"/>
+                <rect x="0" y="207" width="240" height="133" fill="#120a08"/>
+                <!-- table top highlight -->
+                <rect x="0" y="195" width="240" height="3" fill="rgba(201,169,110,.25)"/>
+
+                <!-- MIRROR: large oval Hollywood vanity mirror with bulb lights -->
+                <!-- mirror outer frame -->
+                <ellipse cx="120" cy="110" rx="72" ry="82" fill="url(#mirrorFrame)"/>
+                <!-- mirror glass -->
+                <ellipse cx="120" cy="110" rx="66" ry="76" fill="url(#glassBg)"/>
+                <ellipse cx="120" cy="110" rx="66" ry="76" fill="url(#mirrorGlow)"/>
+                <!-- mirror surface shimmer -->
+                <ellipse cx="105" cy="78" rx="18" ry="10" fill="rgba(255,255,255,.06)" transform="rotate(-20,105,78)"/>
+
+                <!-- Hollywood bulbs around mirror -->
+                <!-- top bulbs -->
+                <circle cx="84" cy="36" r="5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".9"/>
+                <circle cx="84" cy="36" r="3" fill="white"/>
+                <circle cx="102" cy="28" r="5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".9"/>
+                <circle cx="102" cy="28" r="3" fill="white"/>
+                <circle cx="120" cy="26" r="5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".9"/>
+                <circle cx="120" cy="26" r="3" fill="white"/>
+                <circle cx="138" cy="28" r="5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".9"/>
+                <circle cx="138" cy="28" r="3" fill="white"/>
+                <circle cx="156" cy="36" r="5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".9"/>
+                <circle cx="156" cy="36" r="3" fill="white"/>
+                <!-- right side bulbs -->
+                <circle cx="188" cy="68" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="188" cy="68" r="2.5" fill="white"/>
+                <circle cx="192" cy="90" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="192" cy="90" r="2.5" fill="white"/>
+                <circle cx="192" cy="112" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="192" cy="112" r="2.5" fill="white"/>
+                <circle cx="188" cy="134" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="188" cy="134" r="2.5" fill="white"/>
+                <circle cx="178" cy="154" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="178" cy="154" r="2.5" fill="white"/>
+                <!-- left side bulbs -->
+                <circle cx="52" cy="68" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="52" cy="68" r="2.5" fill="white"/>
+                <circle cx="48" cy="90" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="48" cy="90" r="2.5" fill="white"/>
+                <circle cx="48" cy="112" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="48" cy="112" r="2.5" fill="white"/>
+                <circle cx="52" cy="134" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="52" cy="134" r="2.5" fill="white"/>
+                <circle cx="62" cy="154" r="4.5" fill="#fff8e0" filter="url(#bulbGlow)" opacity=".85"/>
+                <circle cx="62" cy="154" r="2.5" fill="white"/>
+
+                <!-- WOMAN reflected in mirror: close-up face doing makeup -->
+                <!-- shoulders -->
+                <path d="M78 188 Q90 180 120 178 Q150 180 162 188 L165 196 Q140 192 120 191 Q100 192 75 196 Z" fill="url(#skinW)"/>
+                <!-- silky robe/top edge -->
+                <path d="M78 188 Q90 183 120 181 Q150 183 162 188" stroke="rgba(255,220,200,.3)" stroke-width="1.5" fill="none"/>
+                <!-- neck -->
+                <rect x="110" y="162" width="20" height="22" rx="8" fill="url(#skinW)"/>
+                <!-- face oval -->
+                <ellipse cx="120" cy="135" rx="34" ry="38" fill="url(#skinW)"/>
+                <!-- jaw -->
+                <path d="M88 145 Q90 166 120 172 Q150 166 152 145" fill="url(#skinW)"/>
+                <!-- facial shading -->
+                <ellipse cx="100" cy="145" rx="10" ry="7" fill="rgba(180,80,60,.1)"/>
+                <ellipse cx="140" cy="145" rx="10" ry="7" fill="rgba(180,80,60,.1)"/>
+                <!-- nose -->
+                <path d="M117 138 Q116 148 114 152 Q118 155 122 154 Q126 155 126 152 Q124 148 123 138" fill="rgba(0,0,0,.07)"/>
+                <!-- eyes — one open, one with brush near it (GRWM moment) -->
+                <!-- left eye open, looking slightly up -->
+                <path d="M100 128 Q108 123 116 128 Q108 134 100 128Z" fill="white"/>
+                <circle cx="108" cy="129" r="4.5" fill="#2d1a0d"/>
+                <circle cx="108" cy="129" r="2.5" fill="#0d0800"/>
+                <circle cx="110" cy="127" r="1" fill="rgba(255,255,255,.8)"/>
+                <path d="M100 127 Q108 121 116 127" stroke="#0d0800" stroke-width="1.5" fill="none"/>
+                <!-- left lashes -->
+                <path d="M100 128 Q97 125 96 123" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M103 125 Q102 121 102 119" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M107 123 Q107 119 108 117" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M111 123 Q112 119 113 117" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M115 125 Q117 122 118 120" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <!-- eyeshadow shimmer on left -->
+                <ellipse cx="108" cy="126" rx="9" ry="4" fill="rgba(180,120,200,.2)"/>
+
+                <!-- right eye — hand holding brush near it -->
+                <path d="M124 128 Q132 123 140 128 Q132 134 124 128Z" fill="white"/>
+                <circle cx="132" cy="129" r="4.5" fill="#2d1a0d"/>
+                <circle cx="132" cy="129" r="2.5" fill="#0d0800"/>
+                <circle cx="134" cy="127" r="1" fill="rgba(255,255,255,.8)"/>
+                <path d="M124 127 Q132 121 140 127" stroke="#0d0800" stroke-width="1.5" fill="none"/>
+                <!-- right lashes -->
+                <path d="M124 128 Q121 125 120 123" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M127 125 Q126 121 126 119" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M131 123 Q131 119 132 117" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M135 123 Q136 119 137 117" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+                <path d="M139 125 Q141 122 142 120" stroke="#0d0800" stroke-width="1.2" fill="none"/>
+
+                <!-- eyebrows -->
+                <path d="M97 120 Q108 115 117 117" stroke="#1a0d00" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M123 117 Q132 114 141 118" stroke="#1a0d00" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+                <!-- lips — bold red (applying lipstick moment) -->
+                <path d="M108 157 Q115 153 120 154 Q125 153 132 157 Q128 161 120 163 Q112 161 108 157Z" fill="#c0392b"/>
+                <path d="M108 157 Q115 160 120 161 Q125 160 132 157 Q128 162 120 164 Q112 162 108 157Z" fill="#e05070"/>
+                <ellipse cx="120" cy="160" rx="5" ry="2" fill="rgba(255,255,255,.12)"/>
+
+                <!-- MAKEUP BRUSH in hand — touching near right eye area -->
+                <!-- arm/hand -->
+                <path d="M160 118 Q168 115 172 112 Q175 108 173 104" stroke="url(#skinW)" stroke-width="6" fill="none" stroke-linecap="round"/>
+                <!-- brush handle (rose gold) -->
+                <line x1="172" y1="112" x2="188" y2="96" stroke="#c9a96e" stroke-width="3" stroke-linecap="round"/>
+                <line x1="172" y1="112" x2="188" y2="96" stroke="rgba(255,255,255,.2)" stroke-width="1.5" stroke-linecap="round"/>
+                <!-- brush ferrule -->
+                <rect x="184" y="91" width="6" height="8" rx="1" fill="#a08040" transform="rotate(-45,187,95)"/>
+                <!-- brush bristles -->
+                <path d="M191 88 Q196 82 194 76 Q188 80 185 86 Z" fill="rgba(255,230,200,.7)"/>
+                <path d="M193 87 Q199 83 198 77 Q191 80 188 86 Z" fill="rgba(240,210,180,.5)"/>
+
+                <!-- PRODUCTS on vanity table -->
+                <!-- perfume bottle (elegant) -->
+                <rect x="14" y="167" width="18" height="32" rx="3" fill="rgba(201,169,110,.2)" stroke="rgba(201,169,110,.5)" stroke-width="1"/>
+                <rect x="19" y="162" width="8" height="8" rx="2" fill="rgba(201,169,110,.4)"/>
+                <rect x="15" y="173" width="16" height="10" rx="1" fill="rgba(255,255,255,.07)"/>
+                <text x="23" y="191" text-anchor="middle" font-family="Georgia,serif" font-size="3.5" fill="rgba(255,255,255,.45)" font-style="italic">No.5</text>
+
+                <!-- skincare serum -->
+                <rect x="42" y="170" width="14" height="26" rx="6" fill="rgba(255,220,200,.15)" stroke="rgba(255,200,180,.35)" stroke-width="1"/>
+                <rect x="46" y="165" width="6" height="8" rx="2" fill="rgba(255,200,180,.3)"/>
+
+                <!-- lip gloss tube -->
+                <rect x="66" y="174" width="8" height="22" rx="3" fill="#E8899F" opacity=".8"/>
+                <rect x="67" y="170" width="6" height="7" rx="2" fill="#d06080"/>
+
+                <!-- mascara wand -->
+                <line x1="86" y1="168" x2="90" y2="196" stroke="#0d0800" stroke-width="3" stroke-linecap="round"/>
+                <ellipse cx="88" cy="168" rx="3" ry="5" fill="#1a0505"/>
+
+                <!-- small rose in glass vase -->
+                <rect x="200" y="174" width="10" height="22" rx="5" fill="rgba(180,220,255,.12)" stroke="rgba(180,200,255,.2)" stroke-width=".8"/>
+                <!-- stem -->
+                <line x1="205" y1="174" x2="205" y2="158" stroke="rgba(80,120,60,.6)" stroke-width="1.5"/>
+                <!-- rose petals -->
+                <circle cx="205" cy="155" r="6" fill="#c0392b" opacity=".8"/>
+                <ellipse cx="202" cy="152" rx="4" ry="3" fill="#e05070" opacity=".7" transform="rotate(-20,202,152)"/>
+                <ellipse cx="208" cy="151" rx="4" ry="3" fill="#e05070" opacity=".7" transform="rotate(20,208,151)"/>
+                <ellipse cx="205" cy="150" rx="3" ry="2" fill="#ff7090" opacity=".6"/>
+                <!-- leaf -->
+                <ellipse cx="201" cy="164" rx="4" ry="2" fill="rgba(60,120,40,.5)" transform="rotate(-40,201,164)"/>
+
+                <!-- mirror stand base -->
+                <rect x="100" y="194" width="40" height="5" rx="2" fill="url(#mirrorFrame)"/>
+                <rect x="108" y="191" width="24" height="5" rx="2" fill="#a08040"/>
+
+                <!-- ambient light beams from bulbs -->
+                <ellipse cx="120" cy="30" rx="40" ry="15" fill="rgba(255,240,200,.08)" filter="url(#glowSoft)"/>
+
+                <!-- IG interface overlay -->
+                <rect width="240" height="22" fill="rgba(0,0,0,.5)"/>
+                <circle cx="16" cy="11" r="7" fill="none" stroke="white" stroke-width="1.2"/>
+                <circle cx="16" cy="11" r="5" fill="#E8899F"/>
+                <text x="28" y="15" font-family="sans-serif" font-size="7.5" fill="white" font-weight="600">lumiere.style</text>
+                <text x="220" y="15" font-family="sans-serif" font-size="14" fill="white" opacity=".6">···</text>
+
+                <!-- fade bottom for text -->
+                <rect width="240" height="340" fill="url(#fadeToBlack)"/>
+
+                <!-- bottom caption block -->
+                <rect x="0" y="250" width="240" height="90" fill="rgba(14,8,15,.92)"/>
+                <line x1="14" y1="262" x2="36" y2="262" stroke="#E8899F" stroke-width="1.5"/>
+                <text x="40" y="265" font-family="monospace" font-size="5.5" fill="rgba(232,137,159,.8)" letter-spacing="2">GRWM · THE SOFT LIFE EDIT</text>
+
+                <text x="14" y="283" font-family="Georgia,serif" font-size="14" font-weight="900" fill="white">Getting ready</text>
+                <text x="14" y="298" font-family="Georgia,serif" font-size="14" font-weight="900" fill="#c9a96e" font-style="italic">feels like art.</text>
+
+                <text x="14" y="315" font-family="monospace" font-size="5" fill="rgba(255,255,255,.3)" letter-spacing=".5">#GRWM  #VanityMirror  #BeautyEdit  #GetReadyWithMe</text>
+                <text x="14" y="327" font-family="monospace" font-size="5" fill="rgba(232,137,159,.4)" letter-spacing=".5">#SoftLifeAesthetic  #LuxuryBeauty  #MorningRoutine</text>
+
+                <!-- engagement bar -->
+                <text x="14" y="340" font-family="monospace" font-size="5.5" fill="rgba(255,255,255,.25)">♥ 14.2K   💬 384   ➤ 1.1K</text>
+              </svg>
+            </div>
+            <div class="sp-label">GRWM · Vanity Mirror Beauty Edit · Instagram Reel</div>
+          </div>
+
+        </div>
+
+        <!-- bottom badge -->
+        <div style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#1a0a1a,#2d0f2d);color:white;border-radius:100px;padding:7px 18px;font-family:'DM Mono',monospace;font-size:.55rem;letter-spacing:.1em;margin-top:1.4rem;box-shadow:0 4px 20px rgba(180,120,255,.2);">
+          <span style="font-size:.7rem;">✦</span> Where I want to take my creative career — fashion, beauty & lifestyle brands
+        </div>
+      </div>
+      <div class="camp-info">
+        <div class="camp-no">04 / 04</div>
+        <div class="camp-tag ct-rose">Fashion · Beauty · Lifestyle</div>
+        <h3 class="camp-title">My Brand <em>Focus & Vision</em></h3>
+        <p class="camp-desc">Deeply passionate about the fashion, beauty, and lifestyle space — where visual identity and emotional storytelling meet. I bring a sharp aesthetic eye, trend-led content thinking, and the ability to translate brand values into campaigns that audiences genuinely connect with.</p>
+        <div class="camp-metrics" style="background:var(--rose-pale);">
+          <div class="cm-i"><div class="cm-n" style="color:var(--rose);">UK</div><div class="cm-l">Market Ready</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:var(--rose);">Now</div><div class="cm-l">Available</div></div>
+          <div class="cm-i"><div class="cm-n" style="color:var(--rose);">All</div><div class="cm-l">Roles Open</div></div>
+        </div>
+        <div class="camp-tools"><span class="ctool">Visual Storytelling</span><span class="ctool">Trend Analysis</span><span class="ctool">Brand Identity</span><span class="ctool">Audience Engagement</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ PAGE 4 — EXP + CONTACT ═══ -->
+<section id="page4">
+  <div class="p4-inner">
+    <div class="p4-grid">
+      <div>
+        <div class="sec-lbl reveal">Professional Experience</div>
+        <h2 class="p4-big reveal">Building real-world<br/><em>marketing skills.</em></h2>
+        <div class="timeline">
+          <div class="tl-i reveal rd1">
+            <div class="tl-dot">🛒</div>
+            <div class="tl-date">Aug 2025 – Present</div>
+            <div class="tl-role">Customer Service Colleague</div>
+            <div class="tl-co">Tesco, UK</div>
+            <ul class="tl-pts">
+              <li>Served 100+ customers daily applying consumer behaviour insight</li>
+              <li>Maintained 99% accuracy in till operations</li>
+              <li>Delivered consistent brand experience in fast-paced UK retail</li>
+            </ul>
+          </div>
+          <div class="tl-i reveal rd2">
+            <div class="tl-dot">📋</div>
+            <div class="tl-date">May – Aug 2025</div>
+            <div class="tl-role">Transcription Project Management Intern</div>
+            <div class="tl-co">Inter-Action Training Ltd, Chepstow</div>
+            <ul class="tl-pts">
+              <li>Achieved 95% client satisfaction rate leading end-to-end projects</li>
+              <li>Reduced errors by 20% through cross-functional collaboration</li>
+              <li>Managed concurrent deadlines with strong attention to brand standards</li>
+            </ul>
+          </div>
+          <div class="tl-i reveal rd3">
+            <div class="tl-dot">🎓</div>
+            <div class="tl-date">2024 – 2025</div>
+            <div class="tl-role">MBA Global Marketing Graduate</div>
+            <div class="tl-co">University of South Wales, Wales</div>
+            <ul class="tl-pts">
+              <li>Geely Capstone: Global Marketing Strategy — Distinction</li>
+              <li>Specialised in brand positioning, integrated campaigns & consumer analysis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-lbl reveal">Certifications</div>
+        <h3 class="certs-h reveal">Recognised Credentials</h3>
+        <div class="cert-row reveal rd1"><div class="cert-ico">G</div><div><div class="cert-nm">Google Ads Certification</div><div class="cert-iss">Google</div></div><div class="cert-yr">2024</div></div>
+        <div class="cert-row reveal rd2"><div class="cert-ico">G</div><div><div class="cert-nm">Fundamentals of Digital Marketing</div><div class="cert-iss">Google Digital Garage</div></div><div class="cert-yr">2024</div></div>
+        <div class="cert-row reveal rd3"><div class="cert-ico">★</div><div><div class="cert-nm">AriSTa Campaign — Core Team</div><div class="cert-iss">Certificate of Appreciation</div></div><div class="cert-yr">—</div></div>
+        <div class="cert-row reveal rd4"><div class="cert-ico">✓</div><div><div class="cert-nm">Traffic Management Survey</div><div class="cert-iss">Certificate of Appreciation</div></div><div class="cert-yr">—</div></div>
+
+        <div class="cc reveal">
+          <div class="cc-h">Let's create something<br/><em>brilliant together.</em></div>
+          <p class="cc-sub">Open to all roles in Brand & Campaign Marketing — in-person, hybrid, and remote across Wales, Bristol, London, and the wider UK.</p>
+          <div class="cc-items">
+            <div class="cc-item"><div class="cc-bul"></div><span><strong>Email:</strong> kanakjaswal8@gmail.com</span></div>
+            <div class="cc-item"><div class="cc-bul"></div><span><strong>Phone:</strong> 07823 813374</span></div>
+            <div class="cc-item"><div class="cc-bul"></div><span><strong>LinkedIn:</strong> kanak-jaswal-marketing</span></div>
+            <div class="cc-item"><div class="cc-bul"></div><span><strong>Location:</strong> Cardiff, Wales, UK</span></div>
+          </div>
+          <div class="avail-pill"><div class="avail-dot"></div>Available for Immediate Start</div>
+        </div>
+        <div class="signoff reveal">Made with passion in Wales 🌿</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-nm">Kanak Jaswal · Brand & Campaign Marketing · Wales, UK</div>
+  <div class="foot-copy">© 2025 · Full right to work in the UK</div>
+</footer>
+
+<script>
+const cursor=document.getElementById('cursor'),ring=document.getElementById('ring');
+const isTouchDevice = ('ontouchstart' in window) || (navigator.maxTouchPoints > 0);
+let mx=0,my=0,rx=0,ry=0;
+if(!isTouchDevice){
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px';});
+  (function animRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing);})();
+}
+document.querySelectorAll('a,button,.hero-pill,.tc,.ctool,.edu-card').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{cursor.style.width='20px';cursor.style.height='20px';ring.style.width='50px';ring.style.height='50px';});
+  el.addEventListener('mouseleave',()=>{cursor.style.width='12px';cursor.style.height='12px';ring.style.width='36px';ring.style.height='36px';});
+});
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
